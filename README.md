@@ -1,4 +1,4 @@
-# FUBURG v0.1.8 Mobile PWA r1
+# FUBURG v0.1.8 Mobile PWA r2
 
 內部工程測試版，源自 FUBURG v0.1.8 Source。保留 Windows 原版，不覆蓋。
 
@@ -17,3 +17,8 @@
 - 原版 Node 核心、人物／綁定、傳輸、語音、FAQ、雙 Kit 模擬及泰文音檔邏輯測試通過；核心與傳輸等 12 個檔案逐位元保持原版。
 - 手機版全部 JS 語法檢查、HTML ID、manifest、離線快取引用檢查通過。
 - Chromium localhost 載入遭環境政策阻擋 (ERR_BLOCKED_BY_ADMINISTRATOR)，未能完成瀏覽器 UI、Service Worker 實際安裝／離線重開測試。尚未部署、未測手機實體 BLE、音訊、Reset 或背景監測。不得視為正式照護驗收。
+
+## r2｜Kit 更換與辨識
+- 正常解綁條件不變。故障／未歸零時，須人工檢查照護並處理原警報、取下及隔離舊 Kit，主動斷線後才能確認更換；保留原歷史及例外事件，不送 Reset，不登記換片。
+- 辨識 Kit 序號僅限未綁定對象且所有 Kit 已停止監測。讀取真實 ID 後關閉連線，不自動綁定。正常綁定仍須輸入實體標籤並核對。
+- 更新須關閉全部舊版視窗再重開，不清除網站資料。仍需 Bluefy 與 Android 實機驗證。
