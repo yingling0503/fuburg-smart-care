@@ -13,6 +13,6 @@ const FuburgPeople=(()=>{
  function bucket(p){return p[p.mode];}
  function event(p,kind,details={}){const b=bucket(p);b.events.unshift({time:now(),kind,details});b.events=b.events.slice(0,1000);}
  function report(p,t){const b=bucket(p),all=C.analyze(b.rows,t,p.mode,b.last_change);if(p.mode!=='research'||!p.baseline_from)return all;const rows=Object.fromEntries(Object.entries(b.rows).filter(([k])=>k.slice(0,10)>=p.baseline_from));const a=C.analyze(rows,t,p.mode,b.last_change);return {...all,learning:a.learning,baseline_days:a.baseline_days,alerts:a.alerts,refs:a.refs,comparison_ready:a.comparison_ready};}
- function updateBed(d,id,bed){const p=person(d,id);bed=bed?code(bed):'';if(bed&&Object.values(d.people).some(q=>q.id!==id&&!q.archived&&q.bed===bed))throw Error('床號已使用');p.bed=bed;}
+ function updateBed(d,id,bed){const p=person(d,id);bed=String(bed||'').trim();bed=bed?code(bed):'';if(bed&&Object.values(d.people).some(q=>q.id!==id&&!q.archived&&q.bed===bed))throw Error('床號已使用');p.bed=bed;}
  return {init,code,serial,match,person,create,bind,unbind,bucket,event,report,updateBed};})();
 if(typeof module!=='undefined')module.exports=FuburgPeople;

@@ -1,6 +1,6 @@
 "use strict";
 const PREFIX='fuburg-smart-care:'+self.registration.scope+':';
-const CACHE=PREFIX+'v018-mobile-r2';
+const CACHE=PREFIX+'v018-mobile-r3';
 const ASSETS=["./", "./index.html", "./care.js", "./center.js", "./core.js", "./faq-en.json", "./faq-th.json", "./faq.js", "./faq.json", "./icon-192.png", "./icon-512.png", "./locale-dict.js", "./locale.js", "./logo.png", "./manifest.webmanifest", "./mobile.css", "./mobile.js", "./people.js", "./portable-voice.js", "./style.css", "./transport.js", "./ui.js", "./voice-catalog.json", "./voice-pack.js", "./voice.js", "./web-engine.js"];
 const URLS=new Set(ASSETS.map(p=>new URL(p,self.registration.scope).href));
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS.map(path=>new Request(path,{cache:'reload'})))));});
