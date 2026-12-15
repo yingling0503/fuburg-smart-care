@@ -1,0 +1,1952 @@
+[
+  {
+    "lang": "zh",
+    "id": "due",
+    "text": "要換尿布了，請協助更換紙尿褲，並查看畫面上的床號。"
+  },
+  {
+    "lang": "zh",
+    "id": "wet1",
+    "text": "偵測到第一次尿濕，請查看畫面上的床號。"
+  },
+  {
+    "lang": "zh",
+    "id": "wet2",
+    "text": "偵測到第二次尿濕，請查看畫面上的床號。"
+  },
+  {
+    "lang": "zh",
+    "id": "wetmore",
+    "text": "偵測到更多尿濕，請查看畫面上的次數及床號。"
+  },
+  {
+    "lang": "zh",
+    "id": "offline",
+    "text": "監測中斷，請檢查設備連線及畫面上的床號。"
+  },
+  {
+    "lang": "zh",
+    "id": "offline_due",
+    "text": "監測中斷，仍有待更換紙尿褲警報，請檢查設備及被照護者。"
+  },
+  {
+    "lang": "zh",
+    "id": "recovered",
+    "text": "設備已重新連線，恢復監測，請查看畫面上的床號。"
+  },
+  {
+    "lang": "zh",
+    "id": "battery",
+    "text": "設備電量偏低，請檢查設備及畫面上的床號。"
+  },
+  {
+    "lang": "zh",
+    "id": "analysis",
+    "text": "有智慧異常提醒，請查看畫面上的詳細資訊及床號。"
+  },
+  {
+    "lang": "zh",
+    "id": "enabled",
+    "text": "富堡語音提醒已啟用。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-01-01",
+    "text": "首次使用先用專用磁吸線充飽電，短按按鍵喚醒 Kit，將接收裝置放在一公尺內。使用 Android Chrome 或電腦 Chrome／Edge 開啟 HTTPS 網頁，先新增匿名照護代碼（可填床號），輸入 Kit 標籤序號，再點搜尋 Kit。核對綁定結果，設定個別提醒門檻並試聽語音。保持前景及螢幕開啟。僅工程測試。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-01-02",
+    "text": "FBSD-01 是富堡的紅外線溫度感測與低功耗藍牙裝置，可向相容接收端傳送尿濕偵測事件。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-01-03",
+    "text": "Kit 是可充電的獨立感測器；每次更換紙尿褲時依正式安裝指引移裝，並確認新一輪監測。實際移裝流程待成品驗證。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-01-04",
+    "text": "主要包括尿濕事件偵測、溫度與電量資料傳輸；工程 APP 另有提醒、重連、歷史統計及個人化分析介面。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-01-05",
+    "text": "規格為 33.6 × 33.6 × 11.8 mm，約 14 g，白色外殼。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-01-06",
+    "text": "以非接觸式紅外線感測目標物及環境溫度，由裝置韌體判斷事件；不是直接量測尿量。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-01-07",
+    "text": "不一定。純網頁版可由支援 Web Bluetooth 的 Android 或電腦瀏覽器直接連接 Kit；iPhone／iPad 一般瀏覽器不支援直接連接。目前各平台尚待實測。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-01-08",
+    "text": "目前純網頁工程版不需要雲端帳號；瀏覽器會詢問藍牙存取權限。正式商業版帳號制度尚未定案。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-01-09",
+    "text": "確認 APP 顯示已連線、最後接收時間持續更新，且有新鮮有效的電量、溫度及計數資料。僅有連線圖示並不足以證明監測有效。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-01-10",
+    "text": "本工程版不能用於診斷疾病或替代照護巡視；正式用途及法規資格須由富堡確認。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-02-01",
+    "text": "請依富堡核准的相容紙尿褲及定位圖安裝。現有資料不足以確認精確位置，暫不提供猜測位置。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-02-02",
+    "text": "需依正式裝配圖對準感測區，不能把桌上朝下試驗當成正式安裝方向。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-02-03",
+    "text": "相容品牌、系列與尺寸尚待富堡確認，不保證一般紙尿褲皆適用。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-02-04",
+    "text": "暫停依賴監測，人工檢查照護對象並依正式裝配指引重新安裝；若無法固定請聯繫客服。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-02-05",
+    "text": "不可自行改變安裝方式；未取得皮膚直接接觸用途的核准前，不應直接貼在皮膚上。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-02-06",
+    "text": "姿勢可能改變感測環境，實際影響待相容紙尿褲測試；仍須例行人工巡視。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-02-07",
+    "text": "完成實際更換及正確移裝後，依 APP 的完成更換流程確認 Reset 成功。工程版的 Reset 不計入正式更換量。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-02-08",
+    "text": "工程模式不計實際更換。非臨床研究模式在設備已歸零時，可人工登記確實更換的紙尿褲；此流程仍待真實紙尿褲驗收。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-02-09",
+    "text": "先確認是否確實更換及 Kit 安裝狀態，再依 APP 流程處理；不要為了清除警報而反覆重置。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-02-10",
+    "text": "本產品提供尿濕偵測事件，尚無資料證明能可靠辨識排便、漏尿位置或漏尿量，請人工檢查。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-03-01",
+    "text": "先建立並選取匿名照護對象，輸入 Kit 標籤序號，喚醒 Kit，再按搜尋 Kit。於瀏覽器清單選擇 FUBURG SENSOR，系統核對 ID 後才建立綁定；已綁定者只接受原設備。多人實機待驗證。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-03-02",
+    "text": "確認已喚醒、有電、藍牙已開啟、近距離且未被其他接收端占用。Kit 有間歇廣播，完成一次搜尋週期後再判斷。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-03-03",
+    "text": "規格記載未連線時廣播約 30 秒、暫停約 30 秒循環；也可能受到距離或干擾影響。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-03-04",
+    "text": "BLE 網頁連線不一定列於 Windows 已配對清單；請以 APP 接收到的最新有效資料確認。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-03-05",
+    "text": "硬體規格標示無障礙最遠 15 公尺；實際受牆壁、人體及接收裝置影響。首次連線請在一公尺內。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-03-06",
+    "text": "硬體規格稱數量取決於接收端與軟體；目前已開發一對多並完成雙 Kit 模擬，實體多設備連線及上限仍待驗收。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-03-07",
+    "text": "查看 APP 顯示的產品序號候選值，與外殼序號比對；多台唯一性仍待驗證。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-03-08",
+    "text": "Android Chrome 及電腦 Chrome／Edge 支援 Web Bluetooth 的裝置可嘗試直接連線；iPhone、iPad 一般瀏覽器不支援。Kit 與各平台相容性仍待實機驗證。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-03-09",
+    "text": "本版不提供遠端查看或跨裝置同步；各相容接收端各自連接 Kit 並保存資料。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-03-10",
+    "text": "Windows 內部測試包由本機提供網頁；若使用代管 HTTPS 網站，首次載入需要網路。BLE 與本機處理在載入後不依賴網路，完整離線使用仍待驗證。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-04-01",
+    "text": "可能是距離、遮蔽、干擾、Kit 休眠或沒電、接收端藍牙或電源狀態改變。先確認狀態與最後接收時間。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-04-02",
+    "text": "網頁版設計為監測中斷時顯示警示，啟用本機語音且頁面正常運作時播報；實體 Web Bluetooth 版本仍待驗證。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-04-03",
+    "text": "網頁在前景運作時會嘗試重連已選取的原 Kit，並驗證完整設備 ID。背景、鎖屏、關閉頁面或藍牙權限撤銷時不能保證重連；仍待實機驗證。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-04-04",
+    "text": "主動中斷與意外斷線不同；主動中斷不應自動重連。需要監測時請重新連線。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-04-05",
+    "text": "原 Windows 工程版已實測恢復連線語音通知；純網頁版仍須實機驗證。須啟用語音並符合播放條件。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-04-06",
+    "text": "先人工檢查照護對象，再確認電源、距離、藍牙及是否被其他接收端占用；仍無法恢復請聯絡客服。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-04-07",
+    "text": "APP 無法即時取得斷線期間的資料。重連後可能取得累計變化，但不能保證還原全部事件或發生時間。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-04-08",
+    "text": "可能是通知封包停止或頁面狀態過期；查看最後接收時間。若超過新鮮度門檻，應視為監測中斷並人工確認。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-04-09",
+    "text": "這不等於更換成功。先確認是否曾關機或重置、實際是否更換，再依外部歸零確認流程處理。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-04-10",
+    "text": "純網頁版關閉後停止監測及語音；鎖屏、背景暫停也可能中斷。請保持頁面前景及螢幕開啟。需要電腦背景接收時，請使用獨立的 v0.1.3 Windows 工程版。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-05-01",
+    "text": "依指南使用專用磁吸充電線及 DC 5 V／0.5 A 電源。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-05-02",
+    "text": "是，指南要求第一次使用前先充滿。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-05-03",
+    "text": "規格標示正常使用條件下至少 72 小時；實際續航依使用與環境而異。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-05-04",
+    "text": "請查看首頁設備電量及最後接收時間；未連線或資料過期時，不能把舊電量當成即時值。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-05-05",
+    "text": "指南記載充電中綠燈恆亮，充電完成綠燈熄滅；也須確認充電線正常接觸。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-05-06",
+    "text": "硬體規格記載低於 3.5 V 時紅燈每 10 秒閃一次；APP 低電量警示已開發，實體低電量情境待驗證。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-05-07",
+    "text": "只使用符合核准規格的電源及專用磁吸線；未確認相容的快充頭不建議自行使用。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-05-08",
+    "text": "尚無核准的佩戴中充電流程，暫不建議；先移除設備再按指南充電，並安排人工照護。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-05-09",
+    "text": "確認電源及專用線材接觸良好、接點乾燥且無異物；如仍異常，停止使用並聯絡客服。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-05-10",
+    "text": "不可自行拆卸內建鋰電池或撬開外殼，請聯絡原廠。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-06-01",
+    "text": "規格記載短按一次喚醒，綠燈閃爍。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-06-02",
+    "text": "規格記載長按約 6 秒進入深度休眠，紅燈亮約 1 秒後熄滅；休眠會中斷監測。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-06-03",
+    "text": "一般表示正在尋求藍牙連線；依當時操作情境及 APP 狀態判斷。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-06-04",
+    "text": "可能是充電中，或連線成功後短暫亮起；兩者需依操作情境區分。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-06-05",
+    "text": "可能是尿濕警示或低電量等狀態，需比對 APP 計數、電量及燈號節奏。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-06-06",
+    "text": "不是。紅燈可能自行熄滅，不能代表尿濕已解除或實際完成更換。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-06-07",
+    "text": "不一定；連線完成後或休眠時燈可能熄滅。以 APP 即時資料與設備狀態確認。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-06-08",
+    "text": "文件稱可觸發尿濕事件，但現場回報可能使計數歸零。此差異尚未釐清，暫不指導客戶雙按。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-06-09",
+    "text": "規格稱為硬體重置；可能影響監測狀態，不作為日常更換流程。除非依原廠支援指示，請勿自行操作。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-06-10",
+    "text": "不一樣。工程 APP Reset 已實測可清除計數及 Alarm，並非電源重啟。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-07-01",
+    "text": "表示 Kit 回報一次有效偵測事件，不必然等於一次生理排尿或一定的尿量。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-07-02",
+    "text": "在設備設定選擇 1～3 次 APP 更換門檻。此設定不改寫硬體門檻；純網頁版待實機驗證。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-07-03",
+    "text": "灰色為尚未達對應次數，藍色表示已偵測事件，達 APP 更換門檻時以紅色呈現；斷線時不能解讀為乾燥。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-07-04",
+    "text": "Kit 實測可在達門檻後繼續累計，APP 應保留真實計數及待處理警報。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-07-05",
+    "text": "正式紙尿褲反應時間尚未驗證，不提供固定秒數保證。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-07-06",
+    "text": "測試中提及約 120 秒屏蔽期，實際規則與解除條件待韌體確認；事件數不能等同生理排尿次數。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-07-07",
+    "text": "立即人工檢查照護對象；確認設備連線、電量、相容紙尿褲安裝及語音設定。若仍異常，停止依賴監測並聯絡客服。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-07-08",
+    "text": "外界溫度變化或感測環境可能造成額外事件；桌上曾發現疑似誤觸發。先人工檢查，勿自行忽略警報。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-07-09",
+    "text": "目前沒有經驗證的尿量換算，不能用事件次數推算毫升。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-07-10",
+    "text": "不是。零次只是未記錄有效事件，不代表紙尿褲必然乾燥，仍需人工照護確認。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-08-01",
+    "text": "首頁點啟用語音，再試聽所選語言的本機聲音；設定會保存，但重新開頁仍可能需要點擊授權。純網頁版沒有 Windows 背景播報。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-08-02",
+    "text": "可以依 APP 設定關閉；關閉後仍需主動查看畫面，不能依賴無聲監測作為唯一警示。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-08-03",
+    "text": "未達門檻時依設定播報相應次數；達門檻時播放更換提醒。實際每一階段語音仍須完整實機驗收。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-08-04",
+    "text": "啟用語音後會提醒要換尿布；工程測試已確認逾時重複提醒。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-08-05",
+    "text": "純網頁版保留逾時重複提醒與播放音量遞增的邏輯，直到確認處理；須維持前景及本機語音播放條件，尚待實機驗證。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-08-06",
+    "text": "語音設定可以調整間隔及播放音量；不能直接調整裝置的系統音量。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-08-07",
+    "text": "先在語音設定啟用並試聽，檢查音量、靜音、輸出裝置及所選語言的本機語音；聲音失效時人工確認照護。 泰文可匯入經確認的離線音檔包，無音檔時只能播放警示音。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-08-08",
+    "text": "已實測工程 Reset 成功後停止重複語音，請以計數及 Alarm 歸零確認。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-08-09",
+    "text": "可能是外部歸零後舊的待更換警報仍保留。確認是否確實更換；尚未更換不必按鍵，提醒繼續。工程模式只可確認設備歸零，不計入更換；非臨床研究模式可另確認實際更換一片。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-08-10",
+    "text": "不能保證。關閉網頁會停止監測及語音，鎖屏或背景暫停也可能中斷。保持螢幕開啟只在支援的前景頁面有效。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-09-01",
+    "text": "首頁每日照護統計；工程測試與正式照護資料需分開。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-09-02",
+    "text": "首頁更換片數統計，正式數據只能來自確認的實際更換，不是所有 Reset。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-09-03",
+    "text": "查看首頁更換時間；若只有工程 Reset 或尚未有效記錄，不能當成真實照護時間。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-09-04",
+    "text": "目前指達更換門檻至確認處理的時間統計，未完成或資料缺失的事件須區分。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-09-05",
+    "text": "在感測趨勢頁面切換 7／30／90 天；介面已測試，正式照護統計仍待實際資料驗證。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-09-06",
+    "text": "工程模式不納入正式照護統計；若正式模式出現缺值，需檢查監測覆蓋與更換紀錄。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-09-07",
+    "text": "每日統計應依本機照護日期分日，歷史應保留；跨日與時區情境仍待驗收。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-09-08",
+    "text": "更正與稽核功能尚待確認，不能直接修改資料庫以免破壞紀錄。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-09-09",
+    "text": "個人照護紀錄依匿名照護代碼保存。舊 Kit 須確認歸零且沒有待處理警報，再斷線解綁，然後綁定新 Kit。歷史保留，但七天分析從換機後重新建立可比較基準。故障無法歸零時需另行處理，不可強制轉移。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-09-10",
+    "text": "可匯出本機 JSON 備份，尚未提供 Excel 或正式照護報告。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-10-01",
+    "text": "以至少七個有效監測日建立個人初步基準；不是單純經過七個日曆日。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-10-02",
+    "text": "即時尿濕與基本設備提醒不需等待七天；個人化異常分析才需要有效基準。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-10-03",
+    "text": "本版已開發個人同時段基準比較，模擬測試通過，正式資料判斷尚待驗證；異常不等同疾病。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-10-04",
+    "text": "初步分析可辨識偏少，但須先排除斷線及資料不足。不能據此判斷少尿或疾病。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-10-05",
+    "text": "已開發用量異常分析並完成模擬測試；實際更換統計及有效基準仍待驗證。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-10-06",
+    "text": "Ta 為環境溫度資料，To 為目標物溫度資料；兩者不是經人體體溫校正的臨床體溫。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-10-07",
+    "text": "感測溫度相對環境或個人歷史基準出現變化，可能涉及安裝、環境及照護狀況，不等同疾病。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-10-08",
+    "text": "不能用 Kit 判定發燒；請使用合適體溫計確認，必要時尋求醫療協助。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-10-09",
+    "text": "不能直接判定。先人工確認照護對象及 Kit 安裝、環境變化，必要時以適當方式測量及求助。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-10-10",
+    "text": "不應把斷線視為正常零事件；工程與模擬資料不納入正式基準。有效天數判定仍待正式驗收。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-11-01",
+    "text": "規格為 IPX4 防潑水，不可浸泡或用高壓水柱清洗。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-11-02",
+    "text": "快速指南提及短時間沖水，但規格要求微濕布清潔且禁用高壓水柱；採較保守的微濕布方式，勿浸泡。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-11-03",
+    "text": "文件未確認這些藥劑的材質相容性，暫勿使用，請向富堡確認核准的清潔方式。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-11-04",
+    "text": "按核准的清潔方法輕柔處理；現有文件未載明視窗專用方法，不使用尖銳工具或未核准清潔劑。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-11-05",
+    "text": "停止使用及充電，勿拆機，聯絡原廠確認是否可安全復用；安排人工照護。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-11-06",
+    "text": "不要繼續依賴可能受損的設備，停止使用並聯絡原廠檢查。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-11-07",
+    "text": "規格標示操作溫度 -10 至 50°C；超出範圍可能損害設備。這不是照護對象的適宜環境溫度。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-11-08",
+    "text": "現行指南與規格警告不得在相關醫療電子設備附近使用；未取得原廠正式安全確認前不可使用。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-11-09",
+    "text": "現行文件明列不得在醫療設施或醫療照護機構內操作；機構適用範圍須富堡與製造商正式釐清，不可宣稱適用。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-11-10",
+    "text": "設備及配件應遠離兒童與寵物；不可拆、擠壓、加熱或刺穿電池。若電池膨脹、異常發熱或漏液，停止使用及充電並尋求原廠協助。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-12-01",
+    "text": "純網頁版資料儲存於目前瀏覽器的 IndexedDB，不使用 Firebase。不同裝置、瀏覽器及網站來源各自隔離；清除網站資料可能遺失。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-12-02",
+    "text": "本版使用固定本機題庫，不呼叫外部 AI API。語音搜尋僅在瀏覽器支援所選語言的本機辨識時啟用，不轉雲端；朗讀使用本機聲音。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-12-03",
+    "text": "可匯出 v0.1.5 JSON 備份，於空白且未連線的同版瀏覽器匯入。不會覆寫既有資料。舊版 v0.1.4 與 Windows SQLite 紀錄維持獨立保存，不自動歸入任何照護者。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-12-04",
+    "text": "尚未開發／驗收，目前不要假設已有雲端備份。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-12-05",
+    "text": "本工程測試版以新增服務費用零元為目標；正式產品售價及服務政策尚未確認。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-12-06",
+    "text": "快速指南載明自出貨日起主機提供 12 個月保固。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-12-07",
+    "text": "指南列出不當使用、自行拆裝或非原廠配件造成故障、天災、逾期及缺少保固憑證等。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-12-08",
+    "text": "請聯絡富堡取得適用原廠配件或檢修資訊；不要自行使用未確認的替代線材或拆機。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-12-09",
+    "text": "正式售價、通路與補助資格尚未由本題庫確認，請以富堡正式公告或客服資訊為準。"
+  },
+  {
+    "lang": "zh",
+    "id": "faq-12-10",
+    "text": "快速指南列客服中心 0800-211-135、官網 www.fuburg.com；正式上線前請複核聯絡資訊。"
+  },
+  {
+    "lang": "en",
+    "id": "due",
+    "text": "Please change the diaper. Check the bed number on the screen."
+  },
+  {
+    "lang": "en",
+    "id": "wet1",
+    "text": "First wetness event detected. Check the bed number on the screen."
+  },
+  {
+    "lang": "en",
+    "id": "wet2",
+    "text": "Second wetness event detected. Check the bed number on the screen."
+  },
+  {
+    "lang": "en",
+    "id": "wetmore",
+    "text": "Additional wetness detected. Check the event count and bed number on the screen."
+  },
+  {
+    "lang": "en",
+    "id": "offline",
+    "text": "Monitoring interrupted. Check the device connection and bed number on the screen."
+  },
+  {
+    "lang": "en",
+    "id": "offline_due",
+    "text": "Monitoring interrupted. A diaper change alert is still pending. Check the device and care recipient."
+  },
+  {
+    "lang": "en",
+    "id": "recovered",
+    "text": "Device reconnected. Monitoring resumed. Check the bed number on the screen."
+  },
+  {
+    "lang": "en",
+    "id": "battery",
+    "text": "Device battery is low. Check the device and bed number on the screen."
+  },
+  {
+    "lang": "en",
+    "id": "analysis",
+    "text": "An unusual pattern was detected. Check the details and bed number on the screen."
+  },
+  {
+    "lang": "en",
+    "id": "enabled",
+    "text": "FUBURG voice alerts are enabled."
+  },
+  {
+    "lang": "en",
+    "id": "faq-01-01",
+    "text": "Charge the Kit with its dedicated magnetic cable before first use. Briefly press the button to wake it and place the receiver within 1 m. Open the supported web app, add an anonymous care ID and optional bed number, enter the Kit label serial number, and search for the Kit. Verify the binding, set the individual threshold and test the voice. Keep the page visible and screen on. Engineering testing only."
+  },
+  {
+    "lang": "en",
+    "id": "faq-01-02",
+    "text": "FBSD-01 is FUBURG's infrared temperature sensor with Bluetooth Low Energy, sending wetness detection events to compatible receivers."
+  },
+  {
+    "lang": "en",
+    "id": "faq-01-03",
+    "text": "The rechargeable Kit is a separate sensor. Transfer it according to approved installation instructions after each diaper change and confirm the next monitoring cycle. Transfer on actual diapers is still awaiting validation."
+  },
+  {
+    "lang": "en",
+    "id": "faq-01-04",
+    "text": "It detects wetness events and transmits temperature and battery readings. The engineering app also provides alerts, reconnection, historical statistics and personalized analysis."
+  },
+  {
+    "lang": "en",
+    "id": "faq-01-05",
+    "text": "33.6 × 33.6 × 11.8 mm, approximately 14 g, with a white housing."
+  },
+  {
+    "lang": "en",
+    "id": "faq-01-06",
+    "text": "Non-contact infrared sensing measures target and ambient temperatures. Firmware determines events; it does not measure urine volume directly."
+  },
+  {
+    "lang": "en",
+    "id": "faq-01-07",
+    "text": "No. Compatible Android or desktop browsers with Web Bluetooth can connect directly; ordinary iPhone and iPad browsers cannot. Platform compatibility still requires physical testing."
+  },
+  {
+    "lang": "en",
+    "id": "faq-01-08",
+    "text": "This engineering web app does not require a cloud account. The browser asks for Bluetooth permission. Commercial account arrangements are not yet finalized."
+  },
+  {
+    "lang": "en",
+    "id": "faq-01-09",
+    "text": "Check the connection status, continuously updated last-received time and fresh valid battery, temperature and count readings. A connection icon alone does not prove monitoring works."
+  },
+  {
+    "lang": "en",
+    "id": "faq-01-10",
+    "text": "This engineering version cannot diagnose disease or replace care rounds. FUBURG must confirm the intended use and regulatory status."
+  },
+  {
+    "lang": "en",
+    "id": "faq-02-01",
+    "text": "Follow the FUBURG-approved compatible diaper and placement diagram. The available information is insufficient to specify an exact position."
+  },
+  {
+    "lang": "en",
+    "id": "faq-02-02",
+    "text": "Align it with the sensing area according to the approved assembly diagram. A face-down bench test does not establish the correct installation direction."
+  },
+  {
+    "lang": "en",
+    "id": "faq-02-03",
+    "text": "Compatible brands, series and sizes still require FUBURG confirmation. Not all diapers are guaranteed compatible."
+  },
+  {
+    "lang": "en",
+    "id": "faq-02-04",
+    "text": "Stop relying on monitoring, check the person manually and reinstall according to approved instructions. Contact support if it cannot be secured."
+  },
+  {
+    "lang": "en",
+    "id": "faq-02-05",
+    "text": "Do not change the installation method yourself. Do not attach directly to skin until direct skin contact is approved."
+  },
+  {
+    "lang": "en",
+    "id": "faq-02-06",
+    "text": "Posture may alter the sensing environment. The actual effect requires compatible-diaper testing. Continue routine manual care rounds."
+  },
+  {
+    "lang": "en",
+    "id": "faq-02-07",
+    "text": "After an actual change and correct transfer, follow the app's change procedure and confirm Reset succeeds. Engineering Reset does not count as an actual change."
+  },
+  {
+    "lang": "en",
+    "id": "faq-02-08",
+    "text": "Engineering mode does not count actual changes. In non-clinical research mode, a confirmed change may be recorded manually after the device reaches zero. This still requires real diaper validation."
+  },
+  {
+    "lang": "en",
+    "id": "faq-02-09",
+    "text": "First confirm whether a change actually occurred and check Kit installation. Follow the app procedure; do not repeatedly reset just to clear an alert."
+  },
+  {
+    "lang": "en",
+    "id": "faq-02-10",
+    "text": "The product reports wetness events. Reliable identification of stool, leakage location or leakage volume has not been established; check manually."
+  },
+  {
+    "lang": "en",
+    "id": "faq-03-01",
+    "text": "Create and select an anonymous recipient, enter the Kit label serial, wake the Kit and select Search Kit. Choose FUBURG SENSOR in the browser. The app verifies the ID before binding and accepts only the original Kit for an existing binding. Multi-Kit physical testing is pending."
+  },
+  {
+    "lang": "en",
+    "id": "faq-03-02",
+    "text": "Check that the Kit is awake, charged, Bluetooth is on, it is nearby and no other receiver is connected. The Kit advertises intermittently; allow one full search cycle."
+  },
+  {
+    "lang": "en",
+    "id": "faq-03-03",
+    "text": "When disconnected, the specification describes about 30 seconds of advertising followed by 30 seconds of pause. Distance or interference may also affect discovery."
+  },
+  {
+    "lang": "en",
+    "id": "faq-03-04",
+    "text": "BLE browser connections need not appear in the Windows paired list. Confirm using fresh valid readings in the app."
+  },
+  {
+    "lang": "en",
+    "id": "faq-03-05",
+    "text": "The specification states up to 15 m without obstacles. Walls, bodies and the receiver affect actual range. For initial connection, stay within 1 m."
+  },
+  {
+    "lang": "en",
+    "id": "faq-03-06",
+    "text": "Capacity depends on receiver and software. Multi-Kit monitoring has been developed and simulated with two devices; physical capacity and acceptance testing remain pending."
+  },
+  {
+    "lang": "en",
+    "id": "faq-03-07",
+    "text": "Compare the displayed serial candidate with the housing label. Uniqueness across multiple physical units still requires validation."
+  },
+  {
+    "lang": "en",
+    "id": "faq-03-08",
+    "text": "Compatible Android Chrome or desktop Chrome/Edge can attempt Web Bluetooth connection. Ordinary iPhone/iPad browsers cannot. Physical compatibility testing remains pending."
+  },
+  {
+    "lang": "en",
+    "id": "faq-03-09",
+    "text": "This version does not provide remote viewing or cross-device synchronization. Each compatible receiver connects to its own Kit and keeps its own data."
+  },
+  {
+    "lang": "en",
+    "id": "faq-03-10",
+    "text": "The Windows local package serves the web files locally. A hosted HTTPS version requires internet to load. BLE and local processing do not require internet once loaded; full offline operation still needs validation."
+  },
+  {
+    "lang": "en",
+    "id": "faq-04-01",
+    "text": "Possible causes include distance, obstructions, interference, Kit sleep or low power, and receiver Bluetooth or power changes. Check status and last reception time."
+  },
+  {
+    "lang": "en",
+    "id": "faq-04-02",
+    "text": "The web app is designed to show an interruption warning and speak when local voice is enabled and the page runs normally. Physical Web Bluetooth validation is pending."
+  },
+  {
+    "lang": "en",
+    "id": "faq-04-03",
+    "text": "While the page runs in the foreground, it attempts to reconnect to the selected original Kit and verifies the full ID. Reconnection is not guaranteed when backgrounded, locked, closed or permissions are revoked. Physical testing is pending."
+  },
+  {
+    "lang": "en",
+    "id": "faq-04-04",
+    "text": "No. Intentional disconnection differs from an unexpected drop. Reconnect manually when monitoring is needed."
+  },
+  {
+    "lang": "en",
+    "id": "faq-04-05",
+    "text": "Recovery voice was tested in the Windows engineering version. Voice must be enabled and available; the web implementation still requires physical verification."
+  },
+  {
+    "lang": "en",
+    "id": "faq-04-06",
+    "text": "Check the recipient manually, then verify power, distance, Bluetooth and whether another receiver occupies the Kit. Contact support if it cannot recover."
+  },
+  {
+    "lang": "en",
+    "id": "faq-04-07",
+    "text": "The app cannot receive real-time data during disconnection. Cumulative changes may appear after reconnection, but individual events and times cannot be guaranteed."
+  },
+  {
+    "lang": "en",
+    "id": "faq-04-08",
+    "text": "Notifications may have stopped or page data may be stale. Check last reception time; treat readings beyond the freshness limit as interrupted and verify manually."
+  },
+  {
+    "lang": "en",
+    "id": "faq-04-09",
+    "text": "Zero does not prove a change. Check whether power-off or reset occurred and whether the diaper was changed, then use the external-zero confirmation procedure."
+  },
+  {
+    "lang": "en",
+    "id": "faq-04-10",
+    "text": "No. Closing the web page stops monitoring and voice. Locking or background suspension may interrupt them. Keep the page visible and screen on. For Windows background reception use the separate v0.1.3 engineering version."
+  },
+  {
+    "lang": "en",
+    "id": "faq-05-01",
+    "text": "Use the dedicated magnetic cable and DC 5 V/0.5 A power supply specified in the guide."
+  },
+  {
+    "lang": "en",
+    "id": "faq-05-02",
+    "text": "Yes. The guide requires a full charge before first use."
+  },
+  {
+    "lang": "en",
+    "id": "faq-05-03",
+    "text": "The specification states at least 72 hours under normal use. Actual runtime depends on use and environment."
+  },
+  {
+    "lang": "en",
+    "id": "faq-05-04",
+    "text": "Check the battery and last reception time on the home page. When disconnected or stale, old battery values are not current readings."
+  },
+  {
+    "lang": "en",
+    "id": "faq-05-05",
+    "text": "The guide states the green light remains on while charging and turns off when full. Also check cable contact."
+  },
+  {
+    "lang": "en",
+    "id": "faq-05-06",
+    "text": "The specification states a red flash every 10 seconds below 3.5 V. App low battery alerts are implemented; physical low-battery testing is pending."
+  },
+  {
+    "lang": "en",
+    "id": "faq-05-07",
+    "text": "Use only approved power specifications and the dedicated magnetic cable. Do not use an unverified fast charger."
+  },
+  {
+    "lang": "en",
+    "id": "faq-05-08",
+    "text": "No approved charging-while-worn procedure is available. Remove the device before charging according to the guide and arrange manual care."
+  },
+  {
+    "lang": "en",
+    "id": "faq-05-09",
+    "text": "Check the power supply, dedicated cable contact, dryness and cleanliness of contacts. If still abnormal, stop use and contact support."
+  },
+  {
+    "lang": "en",
+    "id": "faq-05-10",
+    "text": "Do not disassemble the built-in lithium battery or pry open the housing. Contact the manufacturer."
+  },
+  {
+    "lang": "en",
+    "id": "faq-06-01",
+    "text": "The specification says briefly press once to wake it; the green light flashes."
+  },
+  {
+    "lang": "en",
+    "id": "faq-06-02",
+    "text": "Hold for about 6 seconds for deep sleep. The red light illuminates for about one second then turns off. Sleep interrupts monitoring."
+  },
+  {
+    "lang": "en",
+    "id": "faq-06-03",
+    "text": "Usually Bluetooth discovery or connection seeking. Interpret with the current operation and app status."
+  },
+  {
+    "lang": "en",
+    "id": "faq-06-04",
+    "text": "It may indicate charging or a brief light after connection succeeds. Distinguish by the operating context."
+  },
+  {
+    "lang": "en",
+    "id": "faq-06-05",
+    "text": "It may indicate wetness or low battery. Compare the app count, battery and flashing pattern."
+  },
+  {
+    "lang": "en",
+    "id": "faq-06-06",
+    "text": "No. It may turn off automatically and does not prove wetness is resolved or the diaper changed."
+  },
+  {
+    "lang": "en",
+    "id": "faq-06-07",
+    "text": "Not necessarily. Lights may turn off after connecting or during sleep. Check fresh app readings and device status."
+  },
+  {
+    "lang": "en",
+    "id": "faq-06-08",
+    "text": "Documents say it triggers a wetness event, but bench feedback suggests it may zero the count. The discrepancy is unresolved; do not instruct users to double-press."
+  },
+  {
+    "lang": "en",
+    "id": "faq-06-09",
+    "text": "The specification describes hardware reset. It may affect monitoring and is not the routine change procedure. Do not operate unless instructed by manufacturer support."
+  },
+  {
+    "lang": "en",
+    "id": "faq-06-10",
+    "text": "No. Engineering app Reset was tested to clear count and Alarm; it is not a power restart."
+  },
+  {
+    "lang": "en",
+    "id": "faq-07-01",
+    "text": "One valid event reported by the Kit; it does not necessarily equal one physiological urination or a fixed urine volume."
+  },
+  {
+    "lang": "en",
+    "id": "faq-07-02",
+    "text": "Select 1–3 events in device settings. This does not change the hardware threshold. Physical web testing is pending."
+  },
+  {
+    "lang": "en",
+    "id": "faq-07-03",
+    "text": "Gray means the corresponding count is not reached; blue means an event was detected; red indicates the app change threshold is reached. Disconnection does not mean dry."
+  },
+  {
+    "lang": "en",
+    "id": "faq-07-04",
+    "text": "The Kit was observed to continue counting beyond the threshold. The app retains the actual count and pending alert."
+  },
+  {
+    "lang": "en",
+    "id": "faq-07-05",
+    "text": "Response time on actual diapers has not been validated. No fixed number of seconds is guaranteed."
+  },
+  {
+    "lang": "en",
+    "id": "faq-07-06",
+    "text": "Testing mentioned an approximately 120-second blocking period. Exact firmware conditions remain unconfirmed. Event count is not equivalent to physiological urination count."
+  },
+  {
+    "lang": "en",
+    "id": "faq-07-07",
+    "text": "Check the person immediately. Verify connection, battery, compatible diaper installation and voice settings. Stop relying on monitoring and contact support if abnormal."
+  },
+  {
+    "lang": "en",
+    "id": "faq-07-08",
+    "text": "External temperature or sensing conditions may cause extra events; suspected false triggers occurred during bench tests. Check manually; do not dismiss alerts without checking."
+  },
+  {
+    "lang": "en",
+    "id": "faq-07-09",
+    "text": "No validated urine-volume conversion is available. Counts cannot be converted to milliliters."
+  },
+  {
+    "lang": "en",
+    "id": "faq-07-10",
+    "text": "No. Zero means no valid event recorded, not necessarily a dry diaper. Manual care checks are still needed."
+  },
+  {
+    "lang": "en",
+    "id": "faq-08-01",
+    "text": "Enable voice on the home page and test the selected local language. Preferences are saved, but reopening may require a click to authorize audio. The web version has no Windows background voice."
+  },
+  {
+    "lang": "en",
+    "id": "faq-08-02",
+    "text": "Yes, in the app settings. Continue checking the screen actively; silent monitoring must not be the only alert method."
+  },
+  {
+    "lang": "en",
+    "id": "faq-08-03",
+    "text": "Before the threshold, voice announces the count as configured; at the threshold it requests a change. Each stage still requires full physical acceptance."
+  },
+  {
+    "lang": "en",
+    "id": "faq-08-04",
+    "text": "When voice is enabled it requests a diaper change. Repeated overdue alerts were confirmed in engineering testing."
+  },
+  {
+    "lang": "en",
+    "id": "faq-08-05",
+    "text": "The web version retains repeated alerts with increasing playback volume until confirmation. The page must remain in the foreground and local voice must be available; physical validation is pending."
+  },
+  {
+    "lang": "en",
+    "id": "faq-08-06",
+    "text": "Adjust the repeat interval and playback volume in voice settings. This does not change the device's system volume."
+  },
+  {
+    "lang": "en",
+    "id": "faq-08-07",
+    "text": "Enable and test voice in settings. Check volume, mute, output device and local voice for the selected language. If sound fails, check the person manually. Thai can use a verified offline audio pack. A tone is not spoken Thai."
+  },
+  {
+    "lang": "en",
+    "id": "faq-08-08",
+    "text": "Engineering Reset was tested to stop repeated voice after success. Confirm that count and Alarm reach zero."
+  },
+  {
+    "lang": "en",
+    "id": "faq-08-09",
+    "text": "An old pending alert may remain after external zeroing. Confirm whether a change actually occurred. If not, do not confirm; reminders continue. Engineering confirmation does not count a change. Non-clinical research mode can separately record one actual change."
+  },
+  {
+    "lang": "en",
+    "id": "faq-08-10",
+    "text": "Not guaranteed. Closing the page stops monitoring and voice; lock or background suspension may interrupt them. Screen wake lock only applies to supported foreground pages."
+  },
+  {
+    "lang": "en",
+    "id": "faq-09-01",
+    "text": "See daily care statistics on the home page. Keep engineering and actual care data separate."
+  },
+  {
+    "lang": "en",
+    "id": "faq-09-02",
+    "text": "See the change count on the home page. Actual data must come from confirmed changes, not every Reset."
+  },
+  {
+    "lang": "en",
+    "id": "faq-09-03",
+    "text": "Check the last change on the home page. Engineering Reset or an absent valid record is not an actual care time."
+  },
+  {
+    "lang": "en",
+    "id": "faq-09-04",
+    "text": "Time from reaching the change threshold to confirmed handling. Incomplete events or missing records must be distinguished."
+  },
+  {
+    "lang": "en",
+    "id": "faq-09-05",
+    "text": "Switch between 7, 30 and 90 days in the trends section. The interface was tested; actual care statistics still require validation."
+  },
+  {
+    "lang": "en",
+    "id": "faq-09-06",
+    "text": "Engineering data is excluded from actual care statistics. If actual mode has missing values, check monitoring coverage and change records."
+  },
+  {
+    "lang": "en",
+    "id": "faq-09-07",
+    "text": "Daily statistics use local care dates; history should remain. Day rollover and time-zone scenarios still require acceptance testing."
+  },
+  {
+    "lang": "en",
+    "id": "faq-09-08",
+    "text": "Correction and auditing features are pending. Do not edit the database directly, as this may damage records."
+  },
+  {
+    "lang": "en",
+    "id": "faq-09-09",
+    "text": "History is linked to the anonymous care ID. Confirm the old Kit is zero and has no pending alert, disconnect and unbind, then bind the new Kit. History remains, but the comparable seven-day baseline restarts after replacement. A faulty Kit that cannot zero requires separate handling; do not force transfer."
+  },
+  {
+    "lang": "en",
+    "id": "faq-09-10",
+    "text": "Local JSON backup export is available. Excel and formal care reports are not yet provided."
+  },
+  {
+    "lang": "en",
+    "id": "faq-10-01",
+    "text": "At least seven valid monitoring days establish an initial individual baseline, not merely seven calendar days."
+  },
+  {
+    "lang": "en",
+    "id": "faq-10-02",
+    "text": "Immediate wetness and basic device alerts do not require seven days. Only personalized anomaly analysis requires a valid baseline."
+  },
+  {
+    "lang": "en",
+    "id": "faq-10-03",
+    "text": "Same-time individual comparison is implemented and simulated. Real-data judgment requires validation; an anomaly is not a disease diagnosis."
+  },
+  {
+    "lang": "en",
+    "id": "faq-10-04",
+    "text": "Preliminary analysis can identify low counts, but first rule out disconnection and insufficient data. It cannot diagnose low urine output or disease."
+  },
+  {
+    "lang": "en",
+    "id": "faq-10-05",
+    "text": "Usage anomaly analysis has been developed and simulated. Actual change statistics and valid baselines still require validation."
+  },
+  {
+    "lang": "en",
+    "id": "faq-10-06",
+    "text": "Ta is ambient temperature and To is target temperature. Neither is calibrated as clinical human body temperature."
+  },
+  {
+    "lang": "en",
+    "id": "faq-10-07",
+    "text": "A change relative to the environment or personal historical baseline may involve installation, environment or care conditions. It does not mean disease."
+  },
+  {
+    "lang": "en",
+    "id": "faq-10-08",
+    "text": "The Kit cannot determine fever. Check with a suitable thermometer and seek medical assistance if necessary."
+  },
+  {
+    "lang": "en",
+    "id": "faq-10-09",
+    "text": "It cannot determine that directly. Check the person, Kit installation and environment manually. Measure appropriately and seek help if needed."
+  },
+  {
+    "lang": "en",
+    "id": "faq-10-10",
+    "text": "Disconnections must not be treated as normal zero events. Engineering and simulated data are excluded from the actual baseline. Valid-day criteria still require formal acceptance."
+  },
+  {
+    "lang": "en",
+    "id": "faq-11-01",
+    "text": "IPX4 splash resistance only. Do not immerse or clean with high-pressure water."
+  },
+  {
+    "lang": "en",
+    "id": "faq-11-02",
+    "text": "The quick guide mentions brief rinsing, while the specification calls for a damp cloth and prohibits high-pressure water. Use the more conservative damp-cloth method; do not immerse."
+  },
+  {
+    "lang": "en",
+    "id": "faq-11-03",
+    "text": "Material compatibility with these chemicals is not confirmed. Do not use until FUBURG approves the cleaning method."
+  },
+  {
+    "lang": "en",
+    "id": "faq-11-04",
+    "text": "Clean gently using approved methods. Current documents do not specify a dedicated window method. Do not use sharp tools or unapproved cleaners."
+  },
+  {
+    "lang": "en",
+    "id": "faq-11-05",
+    "text": "Stop use and charging; do not disassemble. Contact the manufacturer to determine safe reuse and arrange manual care."
+  },
+  {
+    "lang": "en",
+    "id": "faq-11-06",
+    "text": "Stop relying on a potentially damaged device. Discontinue use and contact the manufacturer for inspection."
+  },
+  {
+    "lang": "en",
+    "id": "faq-11-07",
+    "text": "The specified operating range is −10 to 50°C. Outside it the device may be damaged. This is not a recommended ambient range for the person."
+  },
+  {
+    "lang": "en",
+    "id": "faq-11-08",
+    "text": "Current guides prohibit use near such medical electronics. Do not use without formal manufacturer safety confirmation."
+  },
+  {
+    "lang": "en",
+    "id": "faq-11-09",
+    "text": "Current documents prohibit operation in medical facilities or medical care institutions. FUBURG and the manufacturer must clarify institutional suitability; it must not be claimed suitable yet."
+  },
+  {
+    "lang": "en",
+    "id": "faq-11-10",
+    "text": "Keep the device and accessories away from children and pets. Do not disassemble, crush, heat or puncture the battery. If swelling, unusual heat or leakage occurs, stop use and charging and contact the manufacturer."
+  },
+  {
+    "lang": "en",
+    "id": "faq-12-01",
+    "text": "In IndexedDB in the current browser, not Firebase. Different devices, browsers and website origins are isolated; clearing site data may erase records."
+  },
+  {
+    "lang": "en",
+    "id": "faq-12-02",
+    "text": "The app uses a fixed local FAQ, with no external AI API. Voice search requires local recognition for the chosen language and never switches to cloud recognition; reading uses a local voice."
+  },
+  {
+    "lang": "en",
+    "id": "faq-12-03",
+    "text": "Export a v0.1.5-compatible JSON backup and import into an empty, disconnected browser database. Existing data is not overwritten. Earlier v0.1.4 and Windows SQLite records remain separate and are not assigned automatically."
+  },
+  {
+    "lang": "en",
+    "id": "faq-12-04",
+    "text": "Not developed or accepted yet. Do not assume cloud backup exists."
+  },
+  {
+    "lang": "en",
+    "id": "faq-12-05",
+    "text": "The engineering version targets zero additional service fees. Commercial price and service policies are not yet confirmed."
+  },
+  {
+    "lang": "en",
+    "id": "faq-12-06",
+    "text": "The quick guide states a 12-month main-unit warranty from shipment."
+  },
+  {
+    "lang": "en",
+    "id": "faq-12-07",
+    "text": "The guide lists misuse, damage caused by unauthorized disassembly or non-original accessories, natural disasters, expired warranty or missing proof."
+  },
+  {
+    "lang": "en",
+    "id": "faq-12-08",
+    "text": "Contact FUBURG for original accessories or repair information. Do not use unverified cables or disassemble it yourself."
+  },
+  {
+    "lang": "en",
+    "id": "faq-12-09",
+    "text": "Official pricing, channels and subsidy eligibility are not confirmed in this FAQ. Refer to official FUBURG announcements or support."
+  },
+  {
+    "lang": "en",
+    "id": "faq-12-10",
+    "text": "The quick guide lists 0800-211-135 and www.fuburg.com. Verify contact details before commercial launch."
+  },
+  {
+    "lang": "th",
+    "id": "due",
+    "text": "ถึงเวลาต้องเปลี่ยนผ้าอ้อมแล้ว กรุณาช่วยเปลี่ยนผ้าอ้อม และตรวจดูหมายเลขเตียงบนหน้าจอ"
+  },
+  {
+    "lang": "th",
+    "id": "wet1",
+    "text": "ตรวจพบความเปียกครั้งที่หนึ่ง โปรดดูหมายเลขเตียงบนหน้าจอ"
+  },
+  {
+    "lang": "th",
+    "id": "wet2",
+    "text": "ตรวจพบความเปียกครั้งที่สอง โปรดดูหมายเลขเตียงบนหน้าจอ"
+  },
+  {
+    "lang": "th",
+    "id": "wetmore",
+    "text": "ตรวจพบความเปียกเพิ่มเติม โปรดดูจำนวนครั้งและหมายเลขเตียงบนหน้าจอ"
+  },
+  {
+    "lang": "th",
+    "id": "offline",
+    "text": "การเฝ้าติดตามหยุดชะงัก กรุณาตรวจสอบการเชื่อมต่ออุปกรณ์และหมายเลขเตียงบนหน้าจอ"
+  },
+  {
+    "lang": "th",
+    "id": "offline_due",
+    "text": "การเฝ้าติดตามหยุดชะงัก และยังมีการแจ้งเตือนให้เปลี่ยนผ้าอ้อมค้างอยู่ กรุณาตรวจสอบอุปกรณ์และผู้รับการดูแล"
+  },
+  {
+    "lang": "th",
+    "id": "recovered",
+    "text": "อุปกรณ์เชื่อมต่อใหม่แล้ว กลับมาเฝ้าติดตาม โปรดดูหมายเลขเตียงบนหน้าจอ"
+  },
+  {
+    "lang": "th",
+    "id": "battery",
+    "text": "แบตเตอรี่ของอุปกรณ์ต่ำ กรุณาตรวจสอบอุปกรณ์และหมายเลขเตียงบนหน้าจอ"
+  },
+  {
+    "lang": "th",
+    "id": "analysis",
+    "text": "มีการแจ้งเตือนความผิดปกติ โปรดตรวจดูรายละเอียดและหมายเลขเตียงบนหน้าจอ"
+  },
+  {
+    "lang": "th",
+    "id": "enabled",
+    "text": "เปิดการแจ้งเตือนด้วยเสียงแล้ว"
+  },
+  {
+    "lang": "th",
+    "id": "faq-01-01",
+    "text": "ชาร์จ Kit ให้เต็มด้วยสายแม่เหล็กเฉพาะก่อนใช้ครั้งแรก กดปุ่มสั้น ๆ เพื่อปลุกเครื่อง วางอุปกรณ์รับสัญญาณในระยะ 1 เมตร เปิดเว็บแอปที่รองรับ เพิ่มรหัสผู้รับการดูแลแบบไม่ระบุชื่อและหมายเลขเตียงถ้ามี กรอกเลขบนฉลาก Kit แล้วค้นหาอุปกรณ์ ตรวจสอบการผูกอุปกรณ์ ตั้งเกณฑ์รายบุคคลและทดสอบเสียง เปิดหน้าเว็บและหน้าจอไว้ ใช้เพื่อทดสอบทางวิศวกรรมเท่านั้น"
+  },
+  {
+    "lang": "th",
+    "id": "faq-01-02",
+    "text": "FBSD-01 เป็นเซ็นเซอร์วัดอุณหภูมิอินฟราเรดของ FUBURG พร้อมบลูทูธพลังงานต่ำ ส่งเหตุการณ์ตรวจพบความเปียกไปยังอุปกรณ์รับสัญญาณที่รองรับ"
+  },
+  {
+    "lang": "th",
+    "id": "faq-01-03",
+    "text": "Kit เป็นเซ็นเซอร์แยกที่ชาร์จไฟได้ ย้ายติดตั้งตามคู่มือที่อนุมัติเมื่อเปลี่ยนผ้าอ้อมแต่ละครั้งและตรวจสอบการเฝ้าติดตามรอบใหม่ ยังต้องทดสอบการย้ายติดตั้งกับผ้าอ้อมจริง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-01-04",
+    "text": "ตรวจจับเหตุการณ์ความเปียก ส่งข้อมูลอุณหภูมิและแบตเตอรี่ แอปรุ่นทดสอบยังมีการแจ้งเตือน การเชื่อมต่อใหม่ สถิติย้อนหลัง และการวิเคราะห์รายบุคคล"
+  },
+  {
+    "lang": "th",
+    "id": "faq-01-05",
+    "text": "33.6 × 33.6 × 11.8 มม. น้ำหนักประมาณ 14 กรัม ตัวเครื่องสีขาว"
+  },
+  {
+    "lang": "th",
+    "id": "faq-01-06",
+    "text": "ใช้เซ็นเซอร์อินฟราเรดแบบไม่สัมผัสวัดอุณหภูมิเป้าหมายและสิ่งแวดล้อม เฟิร์มแวร์ใช้ข้อมูลเพื่อระบุเหตุการณ์ ไม่ได้วัดปริมาณปัสสาวะโดยตรง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-01-07",
+    "text": "ไม่จำเป็น เบราว์เซอร์ Android หรือคอมพิวเตอร์ที่รองรับ Web Bluetooth เชื่อมต่อโดยตรงได้ เบราว์เซอร์ทั่วไปบน iPhone และ iPad ไม่รองรับ ยังต้องทดสอบกับอุปกรณ์จริง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-01-08",
+    "text": "เว็บแอปรุ่นทดสอบไม่ต้องใช้บัญชีคลาวด์ เบราว์เซอร์จะขอสิทธิ์บลูทูธ ระบบบัญชีสำหรับรุ่นจำหน่ายยังไม่สรุป"
+  },
+  {
+    "lang": "th",
+    "id": "faq-01-09",
+    "text": "ตรวจสอบสถานะเชื่อมต่อ เวลารับข้อมูลล่าสุดที่อัปเดตต่อเนื่อง และค่าแบตเตอรี่ อุณหภูมิและจำนวนครั้งที่ใหม่และถูกต้อง ไอคอนเชื่อมต่ออย่างเดียวไม่ยืนยันการเฝ้าติดตาม"
+  },
+  {
+    "lang": "th",
+    "id": "faq-01-10",
+    "text": "รุ่นทดสอบนี้ใช้วินิจฉัยโรคหรือทดแทนการตรวจดูแลไม่ได้ FUBURG ต้องยืนยันขอบเขตการใช้งานและสถานะตามกฎหมาย"
+  },
+  {
+    "lang": "th",
+    "id": "faq-02-01",
+    "text": "ติดตามชนิดผ้าอ้อมและแผนภาพตำแหน่งที่ FUBURG อนุมัติ ข้อมูลที่มีไม่เพียงพอที่จะระบุตำแหน่งที่แน่นอน"
+  },
+  {
+    "lang": "th",
+    "id": "faq-02-02",
+    "text": "จัดให้ตรงกับบริเวณตรวจจับตามแผนภาพติดตั้งที่อนุมัติ การทดสอบคว่ำบนโต๊ะไม่ใช่ทิศทางติดตั้งที่รับรอง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-02-03",
+    "text": "ยี่ห้อ รุ่น และขนาดที่รองรับยังต้องให้ FUBURG ยืนยัน ไม่รับประกันว่าใช้ได้กับผ้าอ้อมทุกชนิด"
+  },
+  {
+    "lang": "th",
+    "id": "faq-02-04",
+    "text": "หยุดพึ่งพาการเฝ้าติดตาม ตรวจผู้รับการดูแลด้วยตนเอง แล้วติดใหม่ตามคู่มือที่อนุมัติ หากยึดไม่ได้ให้ติดต่อฝ่ายบริการ"
+  },
+  {
+    "lang": "th",
+    "id": "faq-02-05",
+    "text": "ห้ามเปลี่ยนวิธีติดตั้งเอง ไม่ควรติดผิวหนังโดยตรงจนกว่าจะได้รับอนุมัติการสัมผัสผิวหนัง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-02-06",
+    "text": "ท่าทางอาจเปลี่ยนสภาพแวดล้อมการตรวจจับ ต้องทดสอบกับผ้าอ้อมที่รองรับจริง ควรตรวจดูแลด้วยตนเองตามปกติ"
+  },
+  {
+    "lang": "th",
+    "id": "faq-02-07",
+    "text": "หลังเปลี่ยนจริงและย้ายติดตั้งถูกต้อง ให้ทำตามขั้นตอนในแอปและยืนยันว่า Reset สำเร็จ การ Reset ทดสอบไม่นับเป็นการเปลี่ยนจริง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-02-08",
+    "text": "โหมดทดสอบไม่นับการเปลี่ยนจริง ในโหมดวิจัยที่ไม่ใช่ทางคลินิก บันทึกการเปลี่ยนจริงด้วยตนเองได้เมื่ออุปกรณ์เป็นศูนย์ ยังต้องยืนยันกับผ้าอ้อมจริง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-02-09",
+    "text": "ตรวจสอบก่อนว่าเปลี่ยนจริงหรือไม่และ Kit ติดตั้งถูกต้องหรือไม่ ทำตามขั้นตอนในแอป อย่า Reset ซ้ำเพียงเพื่อล้างการแจ้งเตือน"
+  },
+  {
+    "lang": "th",
+    "id": "faq-02-10",
+    "text": "ผลิตภัณฑ์รายงานเหตุการณ์ความเปียก ยังไม่มีหลักฐานยืนยันการตรวจจับอุจจาระ ตำแหน่งหรือปริมาณรั่วอย่างเชื่อถือได้ โปรดตรวจด้วยตนเอง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-03-01",
+    "text": "สร้างและเลือกผู้รับการดูแลแบบไม่ระบุชื่อ กรอกเลขฉลาก Kit ปลุกเครื่อง แล้วกดค้นหา Kit เลือก FUBURG SENSOR ในเบราว์เซอร์ แอปตรวจ ID ก่อนผูก หากผูกแล้วจะรับเฉพาะ Kit เดิม ยังต้องทดสอบหลายเครื่องจริง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-03-02",
+    "text": "ตรวจว่า Kit ตื่น มีไฟ เปิดบลูทูธ อยู่ใกล้ และไม่ถูกอุปกรณ์รับอื่นเชื่อมต่อ Kit ส่งสัญญาณเป็นช่วง ๆ ให้รอค้นหาครบรอบ"
+  },
+  {
+    "lang": "th",
+    "id": "faq-03-03",
+    "text": "ตามสเปก เมื่อไม่เชื่อมต่อจะส่งสัญญาณประมาณ 30 วินาทีและหยุดประมาณ 30 วินาทีสลับกัน ระยะทางหรือสัญญาณรบกวนอาจมีผล"
+  },
+  {
+    "lang": "th",
+    "id": "faq-03-04",
+    "text": "การเชื่อมต่อ BLE ผ่านเบราว์เซอร์อาจไม่ปรากฏในรายการจับคู่ Windows ให้ยืนยันจากข้อมูลล่าสุดที่ถูกต้องในแอป"
+  },
+  {
+    "lang": "th",
+    "id": "faq-03-05",
+    "text": "สเปกระบุสูงสุด 15 เมตรเมื่อไม่มีสิ่งกีดขวาง ผนัง ร่างกาย และอุปกรณ์รับมีผลต่อระยะจริง เชื่อมต่อครั้งแรกภายใน 1 เมตร"
+  },
+  {
+    "lang": "th",
+    "id": "faq-03-06",
+    "text": "จำนวนขึ้นกับอุปกรณ์รับและซอฟต์แวร์ พัฒนาการเฝ้าติดตามหลาย Kit และจำลองสองเครื่องแล้ว แต่ยังต้องทดสอบเครื่องจริงและจำนวนสูงสุด"
+  },
+  {
+    "lang": "th",
+    "id": "faq-03-07",
+    "text": "เปรียบเทียบเลขที่แอปแสดงกับฉลากตัวเครื่อง ยังต้องยืนยันความเป็นเอกลักษณ์ของเลขในหลายเครื่องจริง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-03-08",
+    "text": "Android Chrome และ Chrome/Edge บนคอมพิวเตอร์ที่รองรับ Web Bluetooth สามารถลองเชื่อมต่อได้ เบราว์เซอร์ทั่วไปบน iPhone/iPad ไม่รองรับ ยังต้องทดสอบจริง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-03-09",
+    "text": "รุ่นนี้ไม่รองรับการดูทางไกลหรือซิงค์ข้ามอุปกรณ์ อุปกรณ์รับแต่ละเครื่องเชื่อมต่อ Kit ของตนและเก็บข้อมูลแยกกัน"
+  },
+  {
+    "lang": "th",
+    "id": "faq-03-10",
+    "text": "ชุด Windows ให้บริการไฟล์เว็บในเครื่อง ส่วนเว็บ HTTPS ที่โฮสต์ต้องใช้อินเทอร์เน็ตในการโหลด หลังโหลดแล้ว BLE และการประมวลผลในเครื่องไม่ต้องใช้อินเทอร์เน็ต ยังต้องทดสอบการใช้งานออฟไลน์ทั้งหมด"
+  },
+  {
+    "lang": "th",
+    "id": "faq-04-01",
+    "text": "อาจเกิดจากระยะ สิ่งกีดขวาง สัญญาณรบกวน Kit พักหรือไฟหมด หรือการเปลี่ยนสถานะบลูทูธและไฟของอุปกรณ์รับ ตรวจสถานะและเวลารับล่าสุด"
+  },
+  {
+    "lang": "th",
+    "id": "faq-04-02",
+    "text": "เว็บแอปออกแบบให้แสดงคำเตือนเมื่อการเฝ้าติดตามหยุด และพูดเมื่อเปิดเสียงในเครื่องและหน้าเว็บทำงานปกติ ยังต้องทดสอบ Web Bluetooth จริง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-04-03",
+    "text": "เมื่อหน้าเว็บอยู่เบื้องหน้า ระบบพยายามเชื่อม Kit เดิมที่เลือกและตรวจ ID เต็ม ไม่รับประกันเมื่ออยู่เบื้องหลัง ล็อกหน้าจอ ปิดหน้าเว็บ หรือถอนสิทธิ์ ยังต้องทดสอบจริง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-04-04",
+    "text": "ไม่ การตัดโดยตั้งใจต่างจากการหลุดกะทันหัน หากต้องการเฝ้าติดตามให้เชื่อมต่อใหม่ด้วยตนเอง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-04-05",
+    "text": "รุ่นทดสอบ Windows เดิมทดสอบเสียงแจ้งเมื่อฟื้นการเชื่อมต่อแล้ว ต้องเปิดเสียงและเล่นได้ รุ่นเว็บยังต้องยืนยันจริง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-04-06",
+    "text": "ตรวจผู้รับการดูแลด้วยตนเองก่อน จากนั้นตรวจไฟ ระยะ บลูทูธ และว่ามีอุปกรณ์รับอื่นใช้งาน Kit หรือไม่ หากไม่ฟื้นให้ติดต่อฝ่ายบริการ"
+  },
+  {
+    "lang": "th",
+    "id": "faq-04-07",
+    "text": "แอปไม่ได้รับข้อมูลทันทีขณะหลุด หลังเชื่อมใหม่อาจได้ยอดสะสม แต่ไม่รับประกันการกู้ทุกเหตุการณ์หรือเวลาเกิดเหตุ"
+  },
+  {
+    "lang": "th",
+    "id": "faq-04-08",
+    "text": "การแจ้งข้อมูลอาจหยุดหรือข้อมูลหน้าเว็บล้าสมัย ตรวจเวลารับล่าสุด เมื่อเกินเกณฑ์ความสดให้ถือว่าการเฝ้าติดตามหยุดและตรวจด้วยตนเอง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-04-09",
+    "text": "ศูนย์ไม่ยืนยันว่าเปลี่ยนผ้าอ้อมแล้ว ตรวจว่ามีการปิดเครื่องหรือ Reset และเปลี่ยนจริงหรือไม่ แล้วใช้ขั้นตอนยืนยันการเป็นศูนย์จากภายนอก"
+  },
+  {
+    "lang": "th",
+    "id": "faq-04-10",
+    "text": "ไม่ ปิดหน้าเว็บแล้วหยุดเฝ้าติดตามและเสียง การล็อกหรือพักเบื้องหลังอาจขัดจังหวะ เปิดหน้าเว็บและหน้าจอไว้ หากต้องรับข้อมูลเบื้องหลังบน Windows ใช้รุ่นทดสอบ v0.1.3 แยกต่างหาก"
+  },
+  {
+    "lang": "th",
+    "id": "faq-05-01",
+    "text": "ใช้สายชาร์จแม่เหล็กเฉพาะและแหล่งจ่าย DC 5 V/0.5 A ตามคู่มือ"
+  },
+  {
+    "lang": "th",
+    "id": "faq-05-02",
+    "text": "ใช่ คู่มือกำหนดให้ชาร์จเต็มก่อนใช้ครั้งแรก"
+  },
+  {
+    "lang": "th",
+    "id": "faq-05-03",
+    "text": "สเปกระบุอย่างน้อย 72 ชั่วโมงภายใต้การใช้งานปกติ ระยะจริงขึ้นกับการใช้และสภาพแวดล้อม"
+  },
+  {
+    "lang": "th",
+    "id": "faq-05-04",
+    "text": "ดูแบตเตอรี่และเวลารับล่าสุดที่หน้าแรก หากหลุดหรือข้อมูลเก่า ห้ามถือค่าที่บันทึกไว้เป็นค่าปัจจุบัน"
+  },
+  {
+    "lang": "th",
+    "id": "faq-05-05",
+    "text": "คู่มือระบุไฟเขียวติดค้างขณะชาร์จและดับเมื่อเต็ม ตรวจสอบการสัมผัสของสายชาร์จด้วย"
+  },
+  {
+    "lang": "th",
+    "id": "faq-05-06",
+    "text": "สเปกระบุไฟแดงกะพริบทุก 10 วินาทีเมื่อต่ำกว่า 3.5 V แอปมีการเตือนแบตเตอรี่ต่ำแล้ว ยังต้องทดสอบภาวะจริง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-05-07",
+    "text": "ใช้เฉพาะแหล่งจ่ายตามสเปกที่อนุมัติและสายแม่เหล็กเฉพาะ ไม่แนะนำหัวชาร์จเร็วที่ยังไม่ยืนยันความเข้ากันได้"
+  },
+  {
+    "lang": "th",
+    "id": "faq-05-08",
+    "text": "ยังไม่มีขั้นตอนชาร์จขณะสวมใส่ที่อนุมัติ ให้ถอดอุปกรณ์ก่อนชาร์จตามคู่มือและจัดการดูแลด้วยตนเอง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-05-09",
+    "text": "ตรวจแหล่งจ่าย สายเฉพาะ ขั้วสัมผัสว่าแห้งและไม่มีสิ่งแปลกปลอม หากยังผิดปกติให้หยุดใช้และติดต่อฝ่ายบริการ"
+  },
+  {
+    "lang": "th",
+    "id": "faq-05-10",
+    "text": "ห้ามถอดแบตเตอรี่ลิเธียมในตัวหรืองัดตัวเครื่อง ให้ติดต่อผู้ผลิต"
+  },
+  {
+    "lang": "th",
+    "id": "faq-06-01",
+    "text": "สเปกระบุให้กดสั้น ๆ หนึ่งครั้งเพื่อปลุกเครื่อง ไฟเขียวจะกะพริบ"
+  },
+  {
+    "lang": "th",
+    "id": "faq-06-02",
+    "text": "กดค้างประมาณ 6 วินาทีเพื่อพักลึก ไฟแดงติดประมาณหนึ่งวินาทีแล้วดับ การพักจะหยุดเฝ้าติดตาม"
+  },
+  {
+    "lang": "th",
+    "id": "faq-06-03",
+    "text": "โดยทั่วไปกำลังค้นหาการเชื่อมต่อบลูทูธ ให้ดูร่วมกับการทำงานขณะนั้นและสถานะแอป"
+  },
+  {
+    "lang": "th",
+    "id": "faq-06-04",
+    "text": "อาจกำลังชาร์จหรือไฟติดชั่วคราวหลังเชื่อมต่อสำเร็จ ให้แยกจากสถานการณ์ขณะใช้งาน"
+  },
+  {
+    "lang": "th",
+    "id": "faq-06-05",
+    "text": "อาจเตือนความเปียกหรือแบตเตอรี่ต่ำ เปรียบเทียบจำนวนครั้ง แบตเตอรี่ และจังหวะไฟในแอป"
+  },
+  {
+    "lang": "th",
+    "id": "faq-06-06",
+    "text": "ไม่ ไฟอาจดับอัตโนมัติ ไม่ยืนยันว่าความเปียกหมดหรือเปลี่ยนผ้าอ้อมแล้ว"
+  },
+  {
+    "lang": "th",
+    "id": "faq-06-07",
+    "text": "ไม่เสมอไป ไฟอาจดับหลังเชื่อมต่อหรือขณะพัก ตรวจข้อมูลสดในแอปและสถานะอุปกรณ์"
+  },
+  {
+    "lang": "th",
+    "id": "faq-06-08",
+    "text": "เอกสารระบุว่ากระตุ้นเหตุการณ์ความเปียก แต่ผลทดสอบรายงานว่าอาจทำให้จำนวนเป็นศูนย์ ยังไม่ยืนยันความแตกต่าง จึงไม่แนะนำให้กดสองครั้ง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-06-09",
+    "text": "สเปกระบุว่าเป็นการรีเซ็ตฮาร์ดแวร์ อาจกระทบการเฝ้าติดตาม ไม่ใช่ขั้นตอนเปลี่ยนผ้าอ้อมประจำ ห้ามทำเองหากไม่ได้รับคำแนะนำจากผู้ผลิต"
+  },
+  {
+    "lang": "th",
+    "id": "faq-06-10",
+    "text": "ไม่ การ Reset ในแอปรุ่นทดสอบยืนยันว่าเคลียร์จำนวนและ Alarm ไม่ใช่การเริ่มระบบไฟใหม่"
+  },
+  {
+    "lang": "th",
+    "id": "faq-07-01",
+    "text": "Kit รายงานเหตุการณ์ตรวจจับที่ถูกต้องหนึ่งครั้ง ไม่จำเป็นต้องเท่ากับปัสสาวะหนึ่งครั้งหรือปริมาณคงที่"
+  },
+  {
+    "lang": "th",
+    "id": "faq-07-02",
+    "text": "เลือกเกณฑ์ 1–3 ครั้งในการตั้งค่าอุปกรณ์ ไม่เปลี่ยนเกณฑ์ฮาร์ดแวร์ ยังต้องทดสอบรุ่นเว็บจริง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-07-03",
+    "text": "สีเทายังไม่ถึงจำนวนที่กำหนด สีน้ำเงินตรวจพบเหตุการณ์ สีแดงถึงเกณฑ์เปลี่ยนของแอป เมื่อหลุดการเชื่อมต่อไม่ได้แปลว่าแห้ง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-07-04",
+    "text": "ทดสอบพบว่า Kit นับต่อหลังถึงเกณฑ์ แอปเก็บจำนวนจริงและการแจ้งเตือนที่ยังไม่จัดการ"
+  },
+  {
+    "lang": "th",
+    "id": "faq-07-05",
+    "text": "ยังไม่ยืนยันเวลาตอบสนองกับผ้าอ้อมจริง ไม่รับประกันจำนวนวินาทีที่แน่นอน"
+  },
+  {
+    "lang": "th",
+    "id": "faq-07-06",
+    "text": "การทดสอบกล่าวถึงช่วงปิดกั้นประมาณ 120 วินาที กฎและเงื่อนไขเฟิร์มแวร์ยังไม่ยืนยัน จำนวนเหตุการณ์ไม่เท่าจำนวนปัสสาวะจริง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-07-07",
+    "text": "ตรวจผู้รับการดูแลทันที ตรวจการเชื่อมต่อ แบตเตอรี่ การติดตั้งกับผ้าอ้อมที่รองรับ และการตั้งค่าเสียง หากยังผิดปกติให้หยุดพึ่งระบบและติดต่อฝ่ายบริการ"
+  },
+  {
+    "lang": "th",
+    "id": "faq-07-08",
+    "text": "อุณหภูมิภายนอกหรือสภาพการตรวจจับอาจทำให้เกิดเหตุการณ์เพิ่ม การทดสอบบนโต๊ะพบเหตุการณ์ที่สงสัยว่าผิดพลาด ตรวจด้วยตนเองก่อน อย่าเพิกเฉยต่อการเตือน"
+  },
+  {
+    "lang": "th",
+    "id": "faq-07-09",
+    "text": "ยังไม่มีการแปลงปริมาณที่ผ่านการยืนยัน ไม่สามารถใช้จำนวนเหตุการณ์คำนวณมิลลิลิตรได้"
+  },
+  {
+    "lang": "th",
+    "id": "faq-07-10",
+    "text": "ไม่ ศูนย์หมายถึงไม่มีเหตุการณ์ที่บันทึกอย่างถูกต้อง ไม่ได้แปลว่าผ้าอ้อมแห้งแน่นอน ยังต้องตรวจด้วยตนเอง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-08-01",
+    "text": "เปิดเสียงที่หน้าแรกและทดสอบเสียงภาษาในเครื่องที่เลือก ระบบจำการตั้งค่า แต่เปิดหน้าใหม่อาจต้องกดอนุญาตเสียง รุ่นเว็บไม่มีเสียงเบื้องหลังของ Windows"
+  },
+  {
+    "lang": "th",
+    "id": "faq-08-02",
+    "text": "ได้ในแอป หลังปิดต้องตรวจหน้าจอด้วยตนเอง ไม่ใช้การเฝ้าติดตามแบบไม่มีเสียงเป็นการเตือนเพียงอย่างเดียว"
+  },
+  {
+    "lang": "th",
+    "id": "faq-08-03",
+    "text": "ก่อนถึงเกณฑ์จะประกาศจำนวนตามการตั้งค่า เมื่อถึงเกณฑ์จะแจ้งเปลี่ยนผ้าอ้อม ยังต้องทดสอบเสียงทุกขั้นกับเครื่องจริง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-08-04",
+    "text": "เมื่อเปิดเสียงจะเตือนให้เปลี่ยนผ้าอ้อม การเตือนซ้ำเมื่อเลยเวลากำหนดได้รับการทดสอบทางวิศวกรรมแล้ว"
+  },
+  {
+    "lang": "th",
+    "id": "faq-08-05",
+    "text": "รุ่นเว็บคงการเตือนซ้ำและเพิ่มระดับเสียงจนยืนยันการจัดการ ต้องเปิดหน้าเว็บเบื้องหน้าและเสียงในเครื่องพร้อมใช้งาน ยังต้องทดสอบจริง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-08-06",
+    "text": "ปรับช่วงเตือนซ้ำและระดับเสียงเล่นในการตั้งค่าเสียง ไม่เปลี่ยนระดับเสียงระบบของอุปกรณ์"
+  },
+  {
+    "lang": "th",
+    "id": "faq-08-07",
+    "text": "เปิดและทดสอบเสียงในการตั้งค่า ตรวจระดับเสียง การปิดเสียง อุปกรณ์ส่งเสียง และเสียงในเครื่องของภาษาที่เลือก หากเสียงไม่ทำงานให้ตรวจผู้รับการดูแลด้วยตนเอง ภาษาไทยใช้ชุดไฟล์เสียงออฟไลน์ที่ตรวจสอบแล้วได้ หากไม่มีไฟล์เสียง จะมีเพียงเสียงเตือน ไม่ใช่เสียงพูด"
+  },
+  {
+    "lang": "th",
+    "id": "faq-08-08",
+    "text": "ทดสอบแล้วว่า Reset ทางวิศวกรรมสำเร็จจะหยุดเสียงซ้ำ ตรวจว่าจำนวนและ Alarm เป็นศูนย์"
+  },
+  {
+    "lang": "th",
+    "id": "faq-08-09",
+    "text": "การเตือนค้างเดิมอาจยังอยู่หลังจำนวนเป็นศูนย์จากภายนอก ตรวจว่าเปลี่ยนจริงหรือไม่ ถ้ายังไม่เปลี่ยนอย่ายืนยัน ระบบเตือนต่อ โหมดทดสอบไม่นับการเปลี่ยน โหมดวิจัยที่ไม่ใช่ทางคลินิกบันทึกการเปลี่ยนจริงหนึ่งชิ้นแยกได้"
+  },
+  {
+    "lang": "th",
+    "id": "faq-08-10",
+    "text": "ไม่รับประกัน ปิดหน้าเว็บจะหยุดเฝ้าติดตามและเสียง ล็อกหรือพักเบื้องหลังอาจขัดจังหวะ การคงหน้าจอใช้ได้เฉพาะหน้าเบื้องหน้าที่รองรับ"
+  },
+  {
+    "lang": "th",
+    "id": "faq-09-01",
+    "text": "ดูสถิติการดูแลรายวันในหน้าแรก แยกข้อมูลทดสอบจากข้อมูลการดูแลจริง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-09-02",
+    "text": "ดูจำนวนเปลี่ยนที่หน้าแรก ข้อมูลจริงต้องมาจากการยืนยันเปลี่ยนจริง ไม่ใช่ Reset ทุกครั้ง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-09-03",
+    "text": "ดูเวลาเปลี่ยนล่าสุดที่หน้าแรก Reset ทดสอบหรือข้อมูลไม่ถูกต้องไม่นับเป็นเวลาการดูแลจริง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-09-04",
+    "text": "เวลาตั้งแต่ถึงเกณฑ์เปลี่ยนจนยืนยันจัดการ ต้องแยกเหตุการณ์ที่ยังไม่เสร็จหรือข้อมูลขาดหาย"
+  },
+  {
+    "lang": "th",
+    "id": "faq-09-05",
+    "text": "สลับ 7, 30 และ 90 วันในส่วนแนวโน้ม ทดสอบหน้าจอแล้ว แต่ยังต้องยืนยันสถิติการดูแลจริง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-09-06",
+    "text": "ข้อมูลทดสอบไม่รวมในสถิติการดูแลจริง หากโหมดจริงมีค่าขาด ให้ตรวจความครอบคลุมการเฝ้าติดตามและบันทึกการเปลี่ยน"
+  },
+  {
+    "lang": "th",
+    "id": "faq-09-07",
+    "text": "สถิติแยกตามวันที่ในเครื่อง ประวัติควรคงอยู่ ยังต้องทดสอบการเปลี่ยนวันและเขตเวลา"
+  },
+  {
+    "lang": "th",
+    "id": "faq-09-08",
+    "text": "ฟังก์ชันแก้ไขและตรวจสอบย้อนหลังยังไม่ยืนยัน ห้ามแก้ฐานข้อมูลโดยตรงเพราะอาจทำลายบันทึก"
+  },
+  {
+    "lang": "th",
+    "id": "faq-09-09",
+    "text": "ประวัติผูกกับรหัสผู้รับการดูแล ตรวจ Kit เดิมเป็นศูนย์และไม่มีเตือนค้าง ตัดการเชื่อมต่อและยกเลิกการผูก แล้วผูก Kit ใหม่ ประวัติคงอยู่ แต่เริ่มสร้างฐานเปรียบเทียบเจ็ดวันหลังเปลี่ยนใหม่ หากเครื่องเสียจนเป็นศูนย์ไม่ได้ต้องจัดการแยก ห้ามบังคับโอน"
+  },
+  {
+    "lang": "th",
+    "id": "faq-09-10",
+    "text": "ส่งออกสำรอง JSON ในเครื่องได้ ยังไม่มี Excel หรือรายงานการดูแลอย่างเป็นทางการ"
+  },
+  {
+    "lang": "th",
+    "id": "faq-10-01",
+    "text": "ใช้ข้อมูลเฝ้าติดตามที่ถูกต้องอย่างน้อยเจ็ดวันสร้างฐานรายบุคคลเบื้องต้น ไม่ใช่เพียงผ่านเจ็ดวันปฏิทิน"
+  },
+  {
+    "lang": "th",
+    "id": "faq-10-02",
+    "text": "การเตือนความเปียกทันทีและอุปกรณ์พื้นฐานไม่ต้องรอเจ็ดวัน เฉพาะการวิเคราะห์ผิดปกติรายบุคคลที่ต้องมีฐานข้อมูลถูกต้อง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-10-03",
+    "text": "พัฒนาการเปรียบเทียบช่วงเวลาเดียวกันของแต่ละคนและจำลองแล้ว ยังต้องยืนยันกับข้อมูลจริง ความผิดปกติไม่ใช่การวินิจฉัยโรค"
+  },
+  {
+    "lang": "th",
+    "id": "faq-10-04",
+    "text": "การวิเคราะห์เบื้องต้นระบุจำนวนต่ำได้ แต่ต้องแยกการหลุดและข้อมูลไม่พอก่อน ไม่สามารถวินิจฉัยปัสสาวะน้อยหรือโรค"
+  },
+  {
+    "lang": "th",
+    "id": "faq-10-05",
+    "text": "พัฒนาและจำลองการวิเคราะห์การใช้ผิดปกติแล้ว ยังต้องยืนยันสถิติเปลี่ยนจริงและฐานข้อมูลที่ถูกต้อง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-10-06",
+    "text": "Ta คืออุณหภูมิสิ่งแวดล้อม To คืออุณหภูมิเป้าหมาย ทั้งสองไม่ใช่อุณหภูมิร่างกายที่สอบเทียบทางคลินิก"
+  },
+  {
+    "lang": "th",
+    "id": "faq-10-07",
+    "text": "การเปลี่ยนเทียบกับสิ่งแวดล้อมหรือฐานประวัติรายบุคคลอาจเกี่ยวกับการติดตั้ง สิ่งแวดล้อมหรือสภาพการดูแล ไม่ได้หมายถึงโรค"
+  },
+  {
+    "lang": "th",
+    "id": "faq-10-08",
+    "text": "Kit ใช้ตัดสินไข้ไม่ได้ ตรวจด้วยเทอร์โมมิเตอร์ที่เหมาะสมและขอความช่วยเหลือทางการแพทย์เมื่อจำเป็น"
+  },
+  {
+    "lang": "th",
+    "id": "faq-10-09",
+    "text": "ไม่สามารถตัดสินโดยตรง ตรวจผู้รับการดูแล การติดตั้ง Kit และสิ่งแวดล้อมด้วยตนเอง วัดด้วยวิธีเหมาะสมและขอความช่วยเหลือเมื่อจำเป็น"
+  },
+  {
+    "lang": "th",
+    "id": "faq-10-10",
+    "text": "ห้ามถือช่วงหลุดเป็นเหตุการณ์ศูนย์ปกติ ข้อมูลทดสอบและจำลองไม่รวมในฐานจริง เกณฑ์วันถูกต้องยังต้องตรวจรับอย่างเป็นทางการ"
+  },
+  {
+    "lang": "th",
+    "id": "faq-11-01",
+    "text": "ระดับ IPX4 กันน้ำกระเซ็นเท่านั้น ห้ามแช่น้ำหรือฉีดน้ำแรงดันสูง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-11-02",
+    "text": "คู่มือย่อกล่าวถึงล้างน้ำสั้น ๆ แต่สเปกให้ใช้ผ้าหมาดและห้ามน้ำแรงดันสูง ให้ใช้วิธีปลอดภัยกว่าคือผ้าหมาด ห้ามแช่น้ำ"
+  },
+  {
+    "lang": "th",
+    "id": "faq-11-03",
+    "text": "เอกสารยังไม่ยืนยันความเข้ากันได้กับสารเหล่านี้ อย่าใช้จนกว่า FUBURG อนุมัติวิธีทำความสะอาด"
+  },
+  {
+    "lang": "th",
+    "id": "faq-11-04",
+    "text": "ทำอย่างเบามือตามวิธีที่อนุมัติ เอกสารปัจจุบันไม่ระบุวิธีเฉพาะช่องเซ็นเซอร์ ห้ามใช้ของมีคมหรือน้ำยาที่ไม่อนุมัติ"
+  },
+  {
+    "lang": "th",
+    "id": "faq-11-05",
+    "text": "หยุดใช้และชาร์จ ห้ามแกะเครื่อง ติดต่อผู้ผลิตเพื่อยืนยันการใช้ซ้ำอย่างปลอดภัย และจัดการดูแลด้วยตนเอง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-11-06",
+    "text": "อย่าพึ่งพาอุปกรณ์ที่อาจเสียหาย หยุดใช้และติดต่อผู้ผลิตเพื่อตรวจสอบ"
+  },
+  {
+    "lang": "th",
+    "id": "faq-11-07",
+    "text": "สเปกระบุช่วงใช้งาน −10 ถึง 50°C นอกช่วงอาจทำให้อุปกรณ์เสียหาย ไม่ใช่ช่วงอุณหภูมิแวดล้อมที่เหมาะสมสำหรับผู้รับการดูแล"
+  },
+  {
+    "lang": "th",
+    "id": "faq-11-08",
+    "text": "คู่มือปัจจุบันห้ามใช้ใกล้อุปกรณ์การแพทย์ดังกล่าว ห้ามใช้ก่อนผู้ผลิตยืนยันความปลอดภัยอย่างเป็นทางการ"
+  },
+  {
+    "lang": "th",
+    "id": "faq-11-09",
+    "text": "เอกสารปัจจุบันระบุห้ามใช้ในสถานพยาบาลหรือสถานดูแลทางการแพทย์ FUBURG และผู้ผลิตต้องยืนยันขอบเขตการใช้ในสถาบัน ห้ามอ้างว่ารองรับในขณะนี้"
+  },
+  {
+    "lang": "th",
+    "id": "faq-11-10",
+    "text": "เก็บอุปกรณ์และอุปกรณ์เสริมให้พ้นเด็กและสัตว์เลี้ยง ห้ามแกะ บีบ ให้ความร้อนหรือเจาะแบตเตอรี่ หากบวม ร้อนผิดปกติหรือรั่ว ให้หยุดใช้และชาร์จแล้วติดต่อผู้ผลิต"
+  },
+  {
+    "lang": "th",
+    "id": "faq-12-01",
+    "text": "เก็บใน IndexedDB ของเบราว์เซอร์ปัจจุบัน ไม่ใช้ Firebase อุปกรณ์ เบราว์เซอร์ และต้นทางเว็บต่างกันเก็บแยก การล้างข้อมูลเว็บไซต์อาจทำให้ประวัติหาย"
+  },
+  {
+    "lang": "th",
+    "id": "faq-12-02",
+    "text": "แอปใช้คำถามตอบในเครื่องแบบคงที่ ไม่เรียก AI API ภายนอก ค้นหาด้วยเสียงเฉพาะเมื่อรองรับการรู้จำในเครื่องของภาษาที่เลือก ไม่เปลี่ยนไปคลาวด์ อ่านคำตอบด้วยเสียงในเครื่อง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-12-03",
+    "text": "ส่งออก JSON ที่เข้ากันกับ v0.1.5 แล้วนำเข้าในฐานข้อมูลเบราว์เซอร์ว่างที่ไม่ได้เชื่อมต่อ ไม่เขียนทับข้อมูลเดิม ข้อมูล v0.1.4 และ Windows SQLite เก่ายังคงแยกและไม่ผูกให้อัตโนมัติ"
+  },
+  {
+    "lang": "th",
+    "id": "faq-12-04",
+    "text": "ยังไม่ได้พัฒนาหรือผ่านการตรวจรับ อย่าถือว่ามีสำรองบนคลาวด์แล้ว"
+  },
+  {
+    "lang": "th",
+    "id": "faq-12-05",
+    "text": "รุ่นทดสอบตั้งเป้าค่าบริการเพิ่มเติมเป็นศูนย์ ราคาจำหน่ายและนโยบายบริการยังไม่ยืนยัน"
+  },
+  {
+    "lang": "th",
+    "id": "faq-12-06",
+    "text": "คู่มือย่อระบุรับประกันตัวเครื่อง 12 เดือนนับจากวันจัดส่ง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-12-07",
+    "text": "คู่มือระบุการใช้ผิดวิธี ความเสียหายจากแกะเองหรือใช้อุปกรณ์เสริมที่ไม่ใช่ของแท้ ภัยธรรมชาติ หมดประกันหรือไม่มีหลักฐาน"
+  },
+  {
+    "lang": "th",
+    "id": "faq-12-08",
+    "text": "ติดต่อ FUBURG เพื่อหาอุปกรณ์เสริมแท้หรือข้อมูลซ่อม ห้ามใช้สายที่ยังไม่ยืนยันหรือแกะเครื่องเอง"
+  },
+  {
+    "lang": "th",
+    "id": "faq-12-09",
+    "text": "ราคา ช่องทางขาย และสิทธิ์เงินสนับสนุนยังไม่ยืนยันในคำถามชุดนี้ ให้ดูประกาศหรือฝ่ายบริการทางการของ FUBURG"
+  },
+  {
+    "lang": "th",
+    "id": "faq-12-10",
+    "text": "คู่มือย่อระบุ 0800-211-135 และ www.fuburg.com ควรตรวจสอบข้อมูลติดต่อก่อนเปิดใช้เชิงพาณิชย์"
+  }
+]

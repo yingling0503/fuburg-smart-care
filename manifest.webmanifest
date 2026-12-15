@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "富堡智慧紙尿褲｜智慧照護中心",
+  "short_name": "FUBURG Smart Care",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eff5fa",
+  "theme_color": "#176caa",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

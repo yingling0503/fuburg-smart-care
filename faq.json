@@ -1,0 +1,907 @@
+{
+  "version": "0.1.8",
+  "release_status": "internal_review_only",
+  "question_count": 120,
+  "categories": [
+    {
+      "category": "01｜第一次使用與產品認識",
+      "items": [
+        {
+          "id": "01-01",
+          "question": "要怎麼使用？",
+          "answer_draft": "首次使用先用專用磁吸線充飽電，短按按鍵喚醒 Kit，將接收裝置放在一公尺內。使用 Android Chrome 或電腦 Chrome／Edge 開啟 HTTPS 網頁，先新增匿名照護代碼（可填床號），輸入 Kit 標籤序號，再點搜尋 Kit。核對綁定結果，設定個別提醒門檻並試聽語音。保持前景及螢幕開啟。僅工程測試。",
+          "basis": "v0.1.5 Web 工程設計（待實機驗證）",
+          "approved": false
+        },
+        {
+          "id": "01-02",
+          "question": "智慧紙尿褲感測器是什麼？",
+          "answer_draft": "FBSD-01 是富堡的紅外線溫度感測與低功耗藍牙裝置，可向相容接收端傳送尿濕偵測事件。",
+          "basis": "規格",
+          "approved": false
+        },
+        {
+          "id": "01-03",
+          "question": "Kit 可以重複使用嗎？",
+          "answer_draft": "Kit 是可充電的獨立感測器；每次更換紙尿褲時依正式安裝指引移裝，並確認新一輪監測。實際移裝流程待成品驗證。",
+          "basis": "規格＋待驗證",
+          "approved": false
+        },
+        {
+          "id": "01-04",
+          "question": "產品有哪些功能？",
+          "answer_draft": "主要包括尿濕事件偵測、溫度與電量資料傳輸；工程 APP 另有提醒、重連、歷史統計及個人化分析介面。",
+          "basis": "規格＋工程",
+          "approved": false
+        },
+        {
+          "id": "01-05",
+          "question": "Kit 有多大、多重？",
+          "answer_draft": "規格為 33.6 × 33.6 × 11.8 mm，約 14 g，白色外殼。",
+          "basis": "規格",
+          "approved": false
+        },
+        {
+          "id": "01-06",
+          "question": "感應原理是什麼？",
+          "answer_draft": "以非接觸式紅外線感測目標物及環境溫度，由裝置韌體判斷事件；不是直接量測尿量。",
+          "basis": "規格＋工程",
+          "approved": false
+        },
+        {
+          "id": "01-07",
+          "question": "一定要搭配手機嗎？",
+          "answer_draft": "不一定。純網頁版可由支援 Web Bluetooth 的 Android 或電腦瀏覽器直接連接 Kit；iPhone／iPad 一般瀏覽器不支援直接連接。目前各平台尚待實測。",
+          "basis": "v0.1.4 Web 工程設計／快速指南（待驗證）",
+          "approved": false
+        },
+        {
+          "id": "01-08",
+          "question": "第一次使用需要註冊嗎？",
+          "answer_draft": "目前純網頁工程版不需要雲端帳號；瀏覽器會詢問藍牙存取權限。正式商業版帳號制度尚未定案。",
+          "basis": "v0.1.4 Web 工程設計（待驗證）",
+          "approved": false
+        },
+        {
+          "id": "01-09",
+          "question": "如何知道設備已正常運作？",
+          "answer_draft": "確認 APP 顯示已連線、最後接收時間持續更新，且有新鮮有效的電量、溫度及計數資料。僅有連線圖示並不足以證明監測有效。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "01-10",
+          "question": "這是醫療診斷設備嗎？",
+          "answer_draft": "本工程版不能用於診斷疾病或替代照護巡視；正式用途及法規資格須由富堡確認。",
+          "basis": "工程＋待確認",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "02｜安裝與更換紙尿褲",
+      "items": [
+        {
+          "id": "02-01",
+          "question": "Kit 要裝在紙尿褲哪裡？",
+          "answer_draft": "請依富堡核准的相容紙尿褲及定位圖安裝。現有資料不足以確認精確位置，暫不提供猜測位置。",
+          "basis": "待確認",
+          "approved": false
+        },
+        {
+          "id": "02-02",
+          "question": "感應視窗要朝哪個方向？",
+          "answer_draft": "需依正式裝配圖對準感測區，不能把桌上朝下試驗當成正式安裝方向。",
+          "basis": "待確認",
+          "approved": false
+        },
+        {
+          "id": "02-03",
+          "question": "一般紙尿褲也可以用嗎？",
+          "answer_draft": "相容品牌、系列與尺寸尚待富堡確認，不保證一般紙尿褲皆適用。",
+          "basis": "待確認",
+          "approved": false
+        },
+        {
+          "id": "02-04",
+          "question": "黏貼不牢或 Kit 掉了怎麼辦？",
+          "answer_draft": "暫停依賴監測，人工檢查照護對象並依正式裝配指引重新安裝；若無法固定請聯繫客服。",
+          "basis": "待確認",
+          "approved": false
+        },
+        {
+          "id": "02-05",
+          "question": "能直接貼在皮膚上嗎？",
+          "answer_draft": "不可自行改變安裝方式；未取得皮膚直接接觸用途的核准前，不應直接貼在皮膚上。",
+          "basis": "待確認",
+          "approved": false
+        },
+        {
+          "id": "02-06",
+          "question": "翻身或側睡會影響偵測嗎？",
+          "answer_draft": "姿勢可能改變感測環境，實際影響待相容紙尿褲測試；仍須例行人工巡視。",
+          "basis": "待驗證",
+          "approved": false
+        },
+        {
+          "id": "02-07",
+          "question": "換完尿布要做什麼？",
+          "answer_draft": "完成實際更換及正確移裝後，依 APP 的完成更換流程確認 Reset 成功。工程版的 Reset 不計入正式更換量。",
+          "basis": "工程＋待驗證",
+          "approved": false
+        },
+        {
+          "id": "02-08",
+          "question": "還沒尿濕就要換尿布，可以記錄嗎？",
+          "answer_draft": "工程模式不計實際更換。非臨床研究模式在設備已歸零時，可人工登記確實更換的紙尿褲；此流程仍待真實紙尿褲驗收。",
+          "basis": "待驗證＋v0.1.3 工程設計",
+          "approved": false
+        },
+        {
+          "id": "02-09",
+          "question": "忘了 Reset 怎麼辦？",
+          "answer_draft": "先確認是否確實更換及 Kit 安裝狀態，再依 APP 流程處理；不要為了清除警報而反覆重置。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "02-10",
+          "question": "大便或漏尿可以偵測嗎？",
+          "answer_draft": "本產品提供尿濕偵測事件，尚無資料證明能可靠辨識排便、漏尿位置或漏尿量，請人工檢查。",
+          "basis": "待驗證",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "03｜藍牙搜尋、連線與平台",
+      "items": [
+        {
+          "id": "03-01",
+          "question": "如何連接 Kit？",
+          "answer_draft": "先建立並選取匿名照護對象，輸入 Kit 標籤序號，喚醒 Kit，再按搜尋 Kit。於瀏覽器清單選擇 FUBURG SENSOR，系統核對 ID 後才建立綁定；已綁定者只接受原設備。多人實機待驗證。",
+          "basis": "v0.1.5 Web 工程設計（待實機驗證）",
+          "approved": false
+        },
+        {
+          "id": "03-02",
+          "question": "搜尋不到 Kit 怎麼辦？",
+          "answer_draft": "確認已喚醒、有電、藍牙已開啟、近距離且未被其他接收端占用。Kit 有間歇廣播，完成一次搜尋週期後再判斷。",
+          "basis": "指南＋規格＋工程",
+          "approved": false
+        },
+        {
+          "id": "03-03",
+          "question": "為什麼搜尋時有時看得到、有時看不到？",
+          "answer_draft": "規格記載未連線時廣播約 30 秒、暫停約 30 秒循環；也可能受到距離或干擾影響。",
+          "basis": "規格",
+          "approved": false
+        },
+        {
+          "id": "03-04",
+          "question": "為什麼 Windows 已配對裝置中看不到 Kit？",
+          "answer_draft": "BLE 網頁連線不一定列於 Windows 已配對清單；請以 APP 接收到的最新有效資料確認。",
+          "basis": "v0.1.4 Web 工程設計／快速指南（待驗證）",
+          "approved": false
+        },
+        {
+          "id": "03-05",
+          "question": "最遠可以離電腦多遠？",
+          "answer_draft": "硬體規格標示無障礙最遠 15 公尺；實際受牆壁、人體及接收裝置影響。首次連線請在一公尺內。",
+          "basis": "v0.1.4 Web 工程設計／快速指南（待驗證）",
+          "approved": false
+        },
+        {
+          "id": "03-06",
+          "question": "可以同時連接兩顆 Kit 嗎？",
+          "answer_draft": "硬體規格稱數量取決於接收端與軟體；目前已開發一對多並完成雙 Kit 模擬，實體多設備連線及上限仍待驗收。",
+          "basis": "v0.1.6 工程設計（待實機驗證）",
+          "approved": false
+        },
+        {
+          "id": "03-07",
+          "question": "怎麼知道連到的是哪顆 Kit？",
+          "answer_draft": "查看 APP 顯示的產品序號候選值，與外殼序號比對；多台唯一性仍待驗證。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "03-08",
+          "question": "iPhone、Android 或平板能直接連線嗎？",
+          "answer_draft": "Android Chrome 及電腦 Chrome／Edge 支援 Web Bluetooth 的裝置可嘗試直接連線；iPhone、iPad 一般瀏覽器不支援。Kit 與各平台相容性仍待實機驗證。",
+          "basis": "v0.1.4 Web 工程設計／快速指南（待驗證）",
+          "approved": false
+        },
+        {
+          "id": "03-09",
+          "question": "可以在另一台電腦遠端查看嗎？",
+          "answer_draft": "本版不提供遠端查看或跨裝置同步；各相容接收端各自連接 Kit 並保存資料。",
+          "basis": "v0.1.6 工程設計（待實機驗證）",
+          "approved": false
+        },
+        {
+          "id": "03-10",
+          "question": "沒有網路可以使用嗎？",
+          "answer_draft": "Windows 內部測試包由本機提供網頁；若使用代管 HTTPS 網站，首次載入需要網路。BLE 與本機處理在載入後不依賴網路，完整離線使用仍待驗證。",
+          "basis": "v0.1.6 工程設計（待實機驗證）",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "04｜斷線與恢復監測",
+      "items": [
+        {
+          "id": "04-01",
+          "question": "為什麼突然斷線？",
+          "answer_draft": "可能是距離、遮蔽、干擾、Kit 休眠或沒電、接收端藍牙或電源狀態改變。先確認狀態與最後接收時間。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "04-02",
+          "question": "斷線會提醒我嗎？",
+          "answer_draft": "網頁版設計為監測中斷時顯示警示，啟用本機語音且頁面正常運作時播報；實體 Web Bluetooth 版本仍待驗證。",
+          "basis": "v0.1.4 Web 工程設計（待驗證）",
+          "approved": false
+        },
+        {
+          "id": "04-03",
+          "question": "斷線會自己重新連線嗎？",
+          "answer_draft": "網頁在前景運作時會嘗試重連已選取的原 Kit，並驗證完整設備 ID。背景、鎖屏、關閉頁面或藍牙權限撤銷時不能保證重連；仍待實機驗證。",
+          "basis": "v0.1.4 Web 工程設計／快速指南（待驗證）",
+          "approved": false
+        },
+        {
+          "id": "04-04",
+          "question": "自己按中斷連線後會自動連回來嗎？",
+          "answer_draft": "主動中斷與意外斷線不同；主動中斷不應自動重連。需要監測時請重新連線。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "04-05",
+          "question": "重連成功會通知嗎？",
+          "answer_draft": "原 Windows 工程版已實測恢復連線語音通知；純網頁版仍須實機驗證。須啟用語音並符合播放條件。",
+          "basis": "v0.1.6 工程設計（待實機驗證）",
+          "approved": false
+        },
+        {
+          "id": "04-06",
+          "question": "一直重連失敗怎麼辦？",
+          "answer_draft": "先人工檢查照護對象，再確認電源、距離、藍牙及是否被其他接收端占用；仍無法恢復請聯絡客服。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "04-07",
+          "question": "斷線期間還能知道有沒有尿濕嗎？",
+          "answer_draft": "APP 無法即時取得斷線期間的資料。重連後可能取得累計變化，但不能保證還原全部事件或發生時間。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "04-08",
+          "question": "為什麼顯示已連線但資料不更新？",
+          "answer_draft": "可能是通知封包停止或頁面狀態過期；查看最後接收時間。若超過新鮮度門檻，應視為監測中斷並人工確認。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "04-09",
+          "question": "重連後計數變成零怎麼辦？",
+          "answer_draft": "這不等於更換成功。先確認是否曾關機或重置、實際是否更換，再依外部歸零確認流程處理。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "04-10",
+          "question": "關閉網頁還會監測嗎？",
+          "answer_draft": "純網頁版關閉後停止監測及語音；鎖屏、背景暫停也可能中斷。請保持頁面前景及螢幕開啟。需要電腦背景接收時，請使用獨立的 v0.1.3 Windows 工程版。",
+          "basis": "v0.1.4 Web 工程設計／快速指南（待驗證）",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "05｜充電、電池與電量",
+      "items": [
+        {
+          "id": "05-01",
+          "question": "如何充電？",
+          "answer_draft": "依指南使用專用磁吸充電線及 DC 5 V／0.5 A 電源。",
+          "basis": "指南＋規格",
+          "approved": false
+        },
+        {
+          "id": "05-02",
+          "question": "第一次要充飽嗎？",
+          "answer_draft": "是，指南要求第一次使用前先充滿。",
+          "basis": "指南",
+          "approved": false
+        },
+        {
+          "id": "05-03",
+          "question": "充飽可用多久？",
+          "answer_draft": "規格標示正常使用條件下至少 72 小時；實際續航依使用與環境而異。",
+          "basis": "規格",
+          "approved": false
+        },
+        {
+          "id": "05-04",
+          "question": "現在電量剩多少？",
+          "answer_draft": "請查看首頁設備電量及最後接收時間；未連線或資料過期時，不能把舊電量當成即時值。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "05-05",
+          "question": "如何知道充飽了？",
+          "answer_draft": "指南記載充電中綠燈恆亮，充電完成綠燈熄滅；也須確認充電線正常接觸。",
+          "basis": "指南",
+          "approved": false
+        },
+        {
+          "id": "05-06",
+          "question": "電量不足有提醒嗎？",
+          "answer_draft": "硬體規格記載低於 3.5 V 時紅燈每 10 秒閃一次；APP 低電量警示已開發，實體低電量情境待驗證。",
+          "basis": "規格＋待驗證",
+          "approved": false
+        },
+        {
+          "id": "05-07",
+          "question": "可以用手機快充頭嗎？",
+          "answer_draft": "只使用符合核准規格的電源及專用磁吸線；未確認相容的快充頭不建議自行使用。",
+          "basis": "規格",
+          "approved": false
+        },
+        {
+          "id": "05-08",
+          "question": "充電時能同時戴著使用嗎？",
+          "answer_draft": "尚無核准的佩戴中充電流程，暫不建議；先移除設備再按指南充電，並安排人工照護。",
+          "basis": "待確認",
+          "approved": false
+        },
+        {
+          "id": "05-09",
+          "question": "充電沒反應怎麼辦？",
+          "answer_draft": "確認電源及專用線材接觸良好、接點乾燥且無異物；如仍異常，停止使用並聯絡客服。",
+          "basis": "指南＋待確認",
+          "approved": false
+        },
+        {
+          "id": "05-10",
+          "question": "電池可以自己換嗎？",
+          "answer_draft": "不可自行拆卸內建鋰電池或撬開外殼，請聯絡原廠。",
+          "basis": "規格",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "06｜按鍵與燈號",
+      "items": [
+        {
+          "id": "06-01",
+          "question": "怎麼開機？",
+          "answer_draft": "規格記載短按一次喚醒，綠燈閃爍。",
+          "basis": "規格",
+          "approved": false
+        },
+        {
+          "id": "06-02",
+          "question": "怎麼關機或休眠？",
+          "answer_draft": "規格記載長按約 6 秒進入深度休眠，紅燈亮約 1 秒後熄滅；休眠會中斷監測。",
+          "basis": "規格",
+          "approved": false
+        },
+        {
+          "id": "06-03",
+          "question": "綠燈一直閃代表什麼？",
+          "answer_draft": "一般表示正在尋求藍牙連線；依當時操作情境及 APP 狀態判斷。",
+          "basis": "指南＋規格",
+          "approved": false
+        },
+        {
+          "id": "06-04",
+          "question": "綠燈恆亮代表什麼？",
+          "answer_draft": "可能是充電中，或連線成功後短暫亮起；兩者需依操作情境區分。",
+          "basis": "規格",
+          "approved": false
+        },
+        {
+          "id": "06-05",
+          "question": "紅燈一直亮或閃爍是什麼意思？",
+          "answer_draft": "可能是尿濕警示或低電量等狀態，需比對 APP 計數、電量及燈號節奏。",
+          "basis": "指南＋工程",
+          "approved": false
+        },
+        {
+          "id": "06-06",
+          "question": "紅燈自動熄滅代表不用換尿布嗎？",
+          "answer_draft": "不是。紅燈可能自行熄滅，不能代表尿濕已解除或實際完成更換。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "06-07",
+          "question": "完全沒有燈是不是壞了？",
+          "answer_draft": "不一定；連線完成後或休眠時燈可能熄滅。以 APP 即時資料與設備狀態確認。",
+          "basis": "規格",
+          "approved": false
+        },
+        {
+          "id": "06-08",
+          "question": "快速按兩下會怎樣？",
+          "answer_draft": "文件稱可觸發尿濕事件，但現場回報可能使計數歸零。此差異尚未釐清，暫不指導客戶雙按。",
+          "basis": "待確認",
+          "approved": false
+        },
+        {
+          "id": "06-09",
+          "question": "長按超過 10 秒會怎樣？",
+          "answer_draft": "規格稱為硬體重置；可能影響監測狀態，不作為日常更換流程。除非依原廠支援指示，請勿自行操作。",
+          "basis": "規格",
+          "approved": false
+        },
+        {
+          "id": "06-10",
+          "question": "APP Reset 和硬體重啟一樣嗎？",
+          "answer_draft": "不一樣。工程 APP Reset 已實測可清除計數及 Alarm，並非電源重啟。",
+          "basis": "工程",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "07｜尿濕偵測與水滴提醒",
+      "items": [
+        {
+          "id": "07-01",
+          "question": "尿濕一次是什麼意思？",
+          "answer_draft": "表示 Kit 回報一次有效偵測事件，不必然等於一次生理排尿或一定的尿量。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "07-02",
+          "question": "可以設定尿濕幾次才提醒更換嗎？",
+          "answer_draft": "在設備設定選擇 1～3 次 APP 更換門檻。此設定不改寫硬體門檻；純網頁版待實機驗證。",
+          "basis": "v0.1.4 Web 工程設計（待驗證）",
+          "approved": false
+        },
+        {
+          "id": "07-03",
+          "question": "水滴顏色代表什麼？",
+          "answer_draft": "灰色為尚未達對應次數，藍色表示已偵測事件，達 APP 更換門檻時以紅色呈現；斷線時不能解讀為乾燥。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "07-04",
+          "question": "為什麼設定三次卻顯示四次以上？",
+          "answer_draft": "Kit 實測可在達門檻後繼續累計，APP 應保留真實計數及待處理警報。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "07-05",
+          "question": "尿濕後多久會偵測到？",
+          "answer_draft": "正式紙尿褲反應時間尚未驗證，不提供固定秒數保證。",
+          "basis": "待驗證",
+          "approved": false
+        },
+        {
+          "id": "07-06",
+          "question": "兩次尿濕間隔太短會漏記嗎？",
+          "answer_draft": "測試中提及約 120 秒屏蔽期，實際規則與解除條件待韌體確認；事件數不能等同生理排尿次數。",
+          "basis": "待驗證",
+          "approved": false
+        },
+        {
+          "id": "07-07",
+          "question": "為什麼尿濕了卻沒有警報？",
+          "answer_draft": "立即人工檢查照護對象；確認設備連線、電量、相容紙尿褲安裝及語音設定。若仍異常，停止依賴監測並聯絡客服。",
+          "basis": "工程＋待驗證",
+          "approved": false
+        },
+        {
+          "id": "07-08",
+          "question": "明明沒尿濕為什麼有警報？",
+          "answer_draft": "外界溫度變化或感測環境可能造成額外事件；桌上曾發現疑似誤觸發。先人工檢查，勿自行忽略警報。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "07-09",
+          "question": "可以知道尿量多少毫升嗎？",
+          "answer_draft": "目前沒有經驗證的尿量換算，不能用事件次數推算毫升。",
+          "basis": "待驗證",
+          "approved": false
+        },
+        {
+          "id": "07-10",
+          "question": "畫面顯示零次就一定是乾的嗎？",
+          "answer_draft": "不是。零次只是未記錄有效事件，不代表紙尿褲必然乾燥，仍需人工照護確認。",
+          "basis": "工程",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "08｜語音提醒與 Reset",
+      "items": [
+        {
+          "id": "08-01",
+          "question": "怎麼開啟語音提醒？",
+          "answer_draft": "首頁點啟用語音，再試聽所選語言的本機聲音；設定會保存，但重新開頁仍可能需要點擊授權。純網頁版沒有 Windows 背景播報。",
+          "basis": "v0.1.6 工程設計（待實機驗證）",
+          "approved": false
+        },
+        {
+          "id": "08-02",
+          "question": "可以關閉語音嗎？",
+          "answer_draft": "可以依 APP 設定關閉；關閉後仍需主動查看畫面，不能依賴無聲監測作為唯一警示。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "08-03",
+          "question": "第一次或第二次尿濕會說什麼？",
+          "answer_draft": "未達門檻時依設定播報相應次數；達門檻時播放更換提醒。實際每一階段語音仍須完整實機驗收。",
+          "basis": "工程＋待驗證",
+          "approved": false
+        },
+        {
+          "id": "08-04",
+          "question": "到了更換門檻會說什麼？",
+          "answer_draft": "啟用語音後會提醒要換尿布；工程測試已確認逾時重複提醒。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "08-05",
+          "question": "不更換會一直提醒嗎？",
+          "answer_draft": "純網頁版保留逾時重複提醒與播放音量遞增的邏輯，直到確認處理；須維持前景及本機語音播放條件，尚待實機驗證。",
+          "basis": "v0.1.4 Web 工程設計（待驗證）",
+          "approved": false
+        },
+        {
+          "id": "08-06",
+          "question": "可以調整提醒時間及音量嗎？",
+          "answer_draft": "語音設定可以調整間隔及播放音量；不能直接調整裝置的系統音量。",
+          "basis": "v0.1.4 Web 工程設計／快速指南（待驗證）",
+          "approved": false
+        },
+        {
+          "id": "08-07",
+          "question": "為什麼有紅色警示卻沒有聲音？",
+          "answer_draft": "先在語音設定啟用並試聽，檢查音量、靜音、輸出裝置及所選語言的本機語音；聲音失效時人工確認照護。 泰文可匯入經確認的離線音檔包，無音檔時只能播放警示音。",
+          "basis": "v0.1.6 工程設計（待實機驗證）",
+          "approved": false
+        },
+        {
+          "id": "08-08",
+          "question": "按 Reset 後語音會停止嗎？",
+          "answer_draft": "已實測工程 Reset 成功後停止重複語音，請以計數及 Alarm 歸零確認。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "08-09",
+          "question": "為什麼計數零還提醒更換？",
+          "answer_draft": "可能是外部歸零後舊的待更換警報仍保留。確認是否確實更換；尚未更換不必按鍵，提醒繼續。工程模式只可確認設備歸零，不計入更換；非臨床研究模式可另確認實際更換一片。",
+          "basis": "工程＋v0.1.3 工程設計",
+          "approved": false
+        },
+        {
+          "id": "08-10",
+          "question": "關閉網頁或手機鎖屏還會有語音嗎？",
+          "answer_draft": "不能保證。關閉網頁會停止監測及語音，鎖屏或背景暫停也可能中斷。保持螢幕開啟只在支援的前景頁面有效。",
+          "basis": "v0.1.4 Web 工程設計／快速指南（待驗證）",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "09｜照護紀錄與歷史趨勢",
+      "items": [
+        {
+          "id": "09-01",
+          "question": "今日尿濕次數在哪裡看？",
+          "answer_draft": "首頁每日照護統計；工程測試與正式照護資料需分開。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "09-02",
+          "question": "今日使用幾片紙尿褲在哪裡看？",
+          "answer_draft": "首頁更換片數統計，正式數據只能來自確認的實際更換，不是所有 Reset。",
+          "basis": "工程＋待驗證",
+          "approved": false
+        },
+        {
+          "id": "09-03",
+          "question": "如何看上次更換時間？",
+          "answer_draft": "查看首頁更換時間；若只有工程 Reset 或尚未有效記錄，不能當成真實照護時間。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "09-04",
+          "question": "平均處理時間是什麼？",
+          "answer_draft": "目前指達更換門檻至確認處理的時間統計，未完成或資料缺失的事件須區分。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "09-05",
+          "question": "怎麼看最近一週、月或三個月？",
+          "answer_draft": "在感測趨勢頁面切換 7／30／90 天；介面已測試，正式照護統計仍待實際資料驗證。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "09-06",
+          "question": "為什麼我的每日數據一直是零？",
+          "answer_draft": "工程模式不納入正式照護統計；若正式模式出現缺值，需檢查監測覆蓋與更換紀錄。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "09-07",
+          "question": "半夜十二點會清除資料嗎？",
+          "answer_draft": "每日統計應依本機照護日期分日，歷史應保留；跨日與時區情境仍待驗收。",
+          "basis": "待驗證",
+          "approved": false
+        },
+        {
+          "id": "09-08",
+          "question": "可以修改錯誤更換紀錄嗎？",
+          "answer_draft": "更正與稽核功能尚待確認，不能直接修改資料庫以免破壞紀錄。",
+          "basis": "待開發",
+          "approved": false
+        },
+        {
+          "id": "09-09",
+          "question": "換一顆 Kit 後資料會消失嗎？",
+          "answer_draft": "個人照護紀錄依匿名照護代碼保存。舊 Kit 須確認歸零且沒有待處理警報，再斷線解綁，然後綁定新 Kit。歷史保留，但七天分析從換機後重新建立可比較基準。故障無法歸零時需另行處理，不可強制轉移。",
+          "basis": "v0.1.5 Web 工程設計（待實機驗證）",
+          "approved": false
+        },
+        {
+          "id": "09-10",
+          "question": "可以匯出 Excel 或列印報告嗎？",
+          "answer_draft": "可匯出本機 JSON 備份，尚未提供 Excel 或正式照護報告。",
+          "basis": "v0.1.4 Web 工程設計／快速指南（待驗證）",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "10｜七天學習、異常監測與溫度",
+      "items": [
+        {
+          "id": "10-01",
+          "question": "為什麼需要七天學習？",
+          "answer_draft": "以至少七個有效監測日建立個人初步基準；不是單純經過七個日曆日。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "10-02",
+          "question": "七天期間還會有尿濕提醒嗎？",
+          "answer_draft": "即時尿濕與基本設備提醒不需等待七天；個人化異常分析才需要有效基準。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "10-03",
+          "question": "尿濕次數突然變多會提醒嗎？",
+          "answer_draft": "本版已開發個人同時段基準比較，模擬測試通過，正式資料判斷尚待驗證；異常不等同疾病。",
+          "basis": "工程＋待驗證",
+          "approved": false
+        },
+        {
+          "id": "10-04",
+          "question": "尿濕次數突然變少會提醒嗎？",
+          "answer_draft": "初步分析可辨識偏少，但須先排除斷線及資料不足。不能據此判斷少尿或疾病。",
+          "basis": "工程＋待驗證",
+          "approved": false
+        },
+        {
+          "id": "10-05",
+          "question": "紙尿褲突然用很多或很少會提醒嗎？",
+          "answer_draft": "已開發用量異常分析並完成模擬測試；實際更換統計及有效基準仍待驗證。",
+          "basis": "工程＋待驗證",
+          "approved": false
+        },
+        {
+          "id": "10-06",
+          "question": "Ta 和 To 是什麼？",
+          "answer_draft": "Ta 為環境溫度資料，To 為目標物溫度資料；兩者不是經人體體溫校正的臨床體溫。",
+          "basis": "規格＋工程",
+          "approved": false
+        },
+        {
+          "id": "10-07",
+          "question": "相對溫度異常是什麼意思？",
+          "answer_draft": "感測溫度相對環境或個人歷史基準出現變化，可能涉及安裝、環境及照護狀況，不等同疾病。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "10-08",
+          "question": "溫度升高是不是發燒？",
+          "answer_draft": "不能用 Kit 判定發燒；請使用合適體溫計確認，必要時尋求醫療協助。",
+          "basis": "規格＋工程",
+          "approved": false
+        },
+        {
+          "id": "10-09",
+          "question": "溫度突然降低是不是身體失溫？",
+          "answer_draft": "不能直接判定。先人工確認照護對象及 Kit 安裝、環境變化，必要時以適當方式測量及求助。",
+          "basis": "工程",
+          "approved": false
+        },
+        {
+          "id": "10-10",
+          "question": "斷線或工程測試會算進七天嗎？",
+          "answer_draft": "不應把斷線視為正常零事件；工程與模擬資料不納入正式基準。有效天數判定仍待正式驗收。",
+          "basis": "工程",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "11｜清潔、安全與使用限制",
+      "items": [
+        {
+          "id": "11-01",
+          "question": "Kit 防水嗎？",
+          "answer_draft": "規格為 IPX4 防潑水，不可浸泡或用高壓水柱清洗。",
+          "basis": "規格",
+          "approved": false
+        },
+        {
+          "id": "11-02",
+          "question": "可以用水沖洗嗎？",
+          "answer_draft": "快速指南提及短時間沖水，但規格要求微濕布清潔且禁用高壓水柱；採較保守的微濕布方式，勿浸泡。",
+          "basis": "指南＋規格",
+          "approved": false
+        },
+        {
+          "id": "11-03",
+          "question": "可以用酒精、漂白水或消毒液嗎？",
+          "answer_draft": "文件未確認這些藥劑的材質相容性，暫勿使用，請向富堡確認核准的清潔方式。",
+          "basis": "待確認",
+          "approved": false
+        },
+        {
+          "id": "11-04",
+          "question": "如何清潔感應視窗？",
+          "answer_draft": "按核准的清潔方法輕柔處理；現有文件未載明視窗專用方法，不使用尖銳工具或未核准清潔劑。",
+          "basis": "待確認",
+          "approved": false
+        },
+        {
+          "id": "11-05",
+          "question": "設備掉到水裡怎麼辦？",
+          "answer_draft": "停止使用及充電，勿拆機，聯絡原廠確認是否可安全復用；安排人工照護。",
+          "basis": "規格＋安全",
+          "approved": false
+        },
+        {
+          "id": "11-06",
+          "question": "設備摔落、外殼裂開還能用嗎？",
+          "answer_draft": "不要繼續依賴可能受損的設備，停止使用並聯絡原廠檢查。",
+          "basis": "指南＋安全",
+          "approved": false
+        },
+        {
+          "id": "11-07",
+          "question": "可在哪些溫度使用？",
+          "answer_draft": "規格標示操作溫度 -10 至 50°C；超出範圍可能損害設備。這不是照護對象的適宜環境溫度。",
+          "basis": "規格",
+          "approved": false
+        },
+        {
+          "id": "11-08",
+          "question": "有心律調節器或去顫器能使用嗎？",
+          "answer_draft": "現行指南與規格警告不得在相關醫療電子設備附近使用；未取得原廠正式安全確認前不可使用。",
+          "basis": "指南＋規格",
+          "approved": false
+        },
+        {
+          "id": "11-09",
+          "question": "醫院或長照機構可以使用嗎？",
+          "answer_draft": "現行文件明列不得在醫療設施或醫療照護機構內操作；機構適用範圍須富堡與製造商正式釐清，不可宣稱適用。",
+          "basis": "指南＋規格＋待確認",
+          "approved": false
+        },
+        {
+          "id": "11-10",
+          "question": "兒童、寵物或電池異常要注意什麼？",
+          "answer_draft": "設備及配件應遠離兒童與寵物；不可拆、擠壓、加熱或刺穿電池。若電池膨脹、異常發熱或漏液，停止使用及充電並尋求原廠協助。",
+          "basis": "指南＋規格＋安全",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "12｜資料、維護、保固及客服",
+      "items": [
+        {
+          "id": "12-01",
+          "question": "資料存在哪裡？",
+          "answer_draft": "純網頁版資料儲存於目前瀏覽器的 IndexedDB，不使用 Firebase。不同裝置、瀏覽器及網站來源各自隔離；清除網站資料可能遺失。",
+          "basis": "v0.1.4 Web 工程設計／快速指南（待驗證）",
+          "approved": false
+        },
+        {
+          "id": "12-02",
+          "question": "資料會傳到外部 AI 服務嗎？",
+          "answer_draft": "本版使用固定本機題庫，不呼叫外部 AI API。語音搜尋僅在瀏覽器支援所選語言的本機辨識時啟用，不轉雲端；朗讀使用本機聲音。",
+          "basis": "v0.1.6 工程設計（待實機驗證）",
+          "approved": false
+        },
+        {
+          "id": "12-03",
+          "question": "換電腦或重灌後可以恢復資料嗎？",
+          "answer_draft": "可匯出 v0.1.5 JSON 備份，於空白且未連線的同版瀏覽器匯入。不會覆寫既有資料。舊版 v0.1.4 與 Windows SQLite 紀錄維持獨立保存，不自動歸入任何照護者。",
+          "basis": "v0.1.5 Web 工程設計（待實機驗證）",
+          "approved": false
+        },
+        {
+          "id": "12-04",
+          "question": "Google Drive 會自動備份嗎？",
+          "answer_draft": "尚未開發／驗收，目前不要假設已有雲端備份。",
+          "basis": "待開發",
+          "approved": false
+        },
+        {
+          "id": "12-05",
+          "question": "使用 APP 需要付月費嗎？",
+          "answer_draft": "本工程測試版以新增服務費用零元為目標；正式產品售價及服務政策尚未確認。",
+          "basis": "v0.1.4 Web 工程設計／快速指南（待驗證）",
+          "approved": false
+        },
+        {
+          "id": "12-06",
+          "question": "產品保固多久？",
+          "answer_draft": "快速指南載明自出貨日起主機提供 12 個月保固。",
+          "basis": "指南",
+          "approved": false
+        },
+        {
+          "id": "12-07",
+          "question": "哪些狀況不在免費保固內？",
+          "answer_draft": "指南列出不當使用、自行拆裝或非原廠配件造成故障、天災、逾期及缺少保固憑證等。",
+          "basis": "指南",
+          "approved": false
+        },
+        {
+          "id": "12-08",
+          "question": "充電線遺失或 Kit 壞了怎麼辦？",
+          "answer_draft": "請聯絡富堡取得適用原廠配件或檢修資訊；不要自行使用未確認的替代線材或拆機。",
+          "basis": "指南＋規格",
+          "approved": false
+        },
+        {
+          "id": "12-09",
+          "question": "去哪裡購買或詢問價格？",
+          "answer_draft": "正式售價、通路與補助資格尚未由本題庫確認，請以富堡正式公告或客服資訊為準。",
+          "basis": "待確認",
+          "approved": false
+        },
+        {
+          "id": "12-10",
+          "question": "怎麼聯絡富堡客服？",
+          "answer_draft": "快速指南列客服中心 0800-211-135、官網 www.fuburg.com；正式上線前請複核聯絡資訊。",
+          "basis": "指南",
+          "approved": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# FUBURG v0.1.8 Mobile PWA r1
+
+內部工程測試版，源自 FUBURG v0.1.8 Source。保留 Windows 原版，不覆蓋。
+
+## 部署
+- 本資料夾內全部檔案直接放在獨立網站根目錄或 GitHub Pages repository 根目錄（index.html、manifest.webmanifest、sw.js 必須同層）。需 HTTPS。不要上傳原始 Windows EXE、實際照護資料、備份或未核准音檔。GitHub Pages 公開站會公開網頁原始碼及題庫；先確認公司允許公開，否則使用公司核准且具 HTTPS 的內部主機。
+- GitHub Pages：Settings → Pages → Deploy from a branch → main → /(root) → Save。開啟 Pages 顯示的正式網址，不用自行猜測網址。
+- Android Chrome：選單 → 安裝應用程式／加到主畫面。iPhone Safari：分享 → 加入主畫面 → 開啟為網頁 App（如有）。先連網一次並確認離線快取已準備好。
+- Android 的 BLE 需實機驗證。iPhone Safari PWA 不支援 Web Bluetooth，不可監測 Kit。需要原生 BLE APP 才能實現 iPhone 直接連線。
+- 監測時保持 APP 前景及螢幕開啟，人工照護不可省略。此版不保證背景或鎖屏監測。
+
+## 資料及語音
+- 原有 IndexedDB 與匿名 JSON 匯出／匯入機制保留。網站與 Windows localhost 是不同 origin，資料不自動遷移或同步；先備份，再在空白資料庫匯入。網站儲存可能被清除，請定期備份。不要輸入姓名及敏感個資。
+- 本次未提供 390 段實際 Windows 音檔；靜態網站不含 Windows 本機合成服務。可用手機支援的本機語音及原有泰文音檔包匯入／錄音功能。三語離線固定音檔移植、授權與試聽待驗證。
+
+## QA
+- 原版 Node 核心、人物／綁定、傳輸、語音、FAQ、雙 Kit 模擬及泰文音檔邏輯測試通過；核心與傳輸等 12 個檔案逐位元保持原版。
+- 手機版全部 JS 語法檢查、HTML ID、manifest、離線快取引用檢查通過。
+- Chromium localhost 載入遭環境政策阻擋 (ERR_BLOCKED_BY_ADMINISTRATOR)，未能完成瀏覽器 UI、Service Worker 實際安裝／離線重開測試。尚未部署、未測手機實體 BLE、音訊、Reset 或背景監測。不得視為正式照護驗收。

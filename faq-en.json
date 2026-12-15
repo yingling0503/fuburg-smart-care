@@ -1,0 +1,907 @@
+{
+  "version": "0.1.8",
+  "release_status": "internal_review_only",
+  "question_count": 120,
+  "categories": [
+    {
+      "category": "01｜Getting started & product",
+      "items": [
+        {
+          "id": "01-01",
+          "question": "How do I get started?",
+          "answer_draft": "Charge the Kit with its dedicated magnetic cable before first use. Briefly press the button to wake it and place the receiver within 1 m. Open the supported web app, add an anonymous care ID and optional bed number, enter the Kit label serial number, and search for the Kit. Verify the binding, set the individual threshold and test the voice. Keep the page visible and screen on. Engineering testing only.",
+          "basis": "Web engineering design / guide (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "01-02",
+          "question": "What is the smart diaper sensor?",
+          "answer_draft": "FBSD-01 is FUBURG's infrared temperature sensor with Bluetooth Low Energy, sending wetness detection events to compatible receivers.",
+          "basis": "Specification",
+          "approved": false
+        },
+        {
+          "id": "01-03",
+          "question": "Can the Kit be reused?",
+          "answer_draft": "The rechargeable Kit is a separate sensor. Transfer it according to approved installation instructions after each diaper change and confirm the next monitoring cycle. Transfer on actual diapers is still awaiting validation.",
+          "basis": "Specification + Validation pending",
+          "approved": false
+        },
+        {
+          "id": "01-04",
+          "question": "What does the product do?",
+          "answer_draft": "It detects wetness events and transmits temperature and battery readings. The engineering app also provides alerts, reconnection, historical statistics and personalized analysis.",
+          "basis": "Specification + Engineering",
+          "approved": false
+        },
+        {
+          "id": "01-05",
+          "question": "How large and heavy is the Kit?",
+          "answer_draft": "33.6 × 33.6 × 11.8 mm, approximately 14 g, with a white housing.",
+          "basis": "Specification",
+          "approved": false
+        },
+        {
+          "id": "01-06",
+          "question": "How does detection work?",
+          "answer_draft": "Non-contact infrared sensing measures target and ambient temperatures. Firmware determines events; it does not measure urine volume directly.",
+          "basis": "Specification + Engineering",
+          "approved": false
+        },
+        {
+          "id": "01-07",
+          "question": "Do I need a smartphone?",
+          "answer_draft": "No. Compatible Android or desktop browsers with Web Bluetooth can connect directly; ordinary iPhone and iPad browsers cannot. Platform compatibility still requires physical testing.",
+          "basis": "Web engineering design / guide (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "01-08",
+          "question": "Do I need to register first?",
+          "answer_draft": "This engineering web app does not require a cloud account. The browser asks for Bluetooth permission. Commercial account arrangements are not yet finalized.",
+          "basis": "Web engineering design / guide (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "01-09",
+          "question": "How do I know monitoring is working?",
+          "answer_draft": "Check the connection status, continuously updated last-received time and fresh valid battery, temperature and count readings. A connection icon alone does not prove monitoring works.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "01-10",
+          "question": "Is this a medical diagnostic device?",
+          "answer_draft": "This engineering version cannot diagnose disease or replace care rounds. FUBURG must confirm the intended use and regulatory status.",
+          "basis": "Engineering + Confirmation pending",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "02｜Installation & diaper changes",
+      "items": [
+        {
+          "id": "02-01",
+          "question": "Where should I attach the Kit?",
+          "answer_draft": "Follow the FUBURG-approved compatible diaper and placement diagram. The available information is insufficient to specify an exact position.",
+          "basis": "Confirmation pending",
+          "approved": false
+        },
+        {
+          "id": "02-02",
+          "question": "Which way should the sensor window face?",
+          "answer_draft": "Align it with the sensing area according to the approved assembly diagram. A face-down bench test does not establish the correct installation direction.",
+          "basis": "Confirmation pending",
+          "approved": false
+        },
+        {
+          "id": "02-03",
+          "question": "Can I use ordinary diapers?",
+          "answer_draft": "Compatible brands, series and sizes still require FUBURG confirmation. Not all diapers are guaranteed compatible.",
+          "basis": "Confirmation pending",
+          "approved": false
+        },
+        {
+          "id": "02-04",
+          "question": "What if the Kit is loose or falls off?",
+          "answer_draft": "Stop relying on monitoring, check the person manually and reinstall according to approved instructions. Contact support if it cannot be secured.",
+          "basis": "Confirmation pending",
+          "approved": false
+        },
+        {
+          "id": "02-05",
+          "question": "Can I attach it directly to skin?",
+          "answer_draft": "Do not change the installation method yourself. Do not attach directly to skin until direct skin contact is approved.",
+          "basis": "Confirmation pending",
+          "approved": false
+        },
+        {
+          "id": "02-06",
+          "question": "Does turning or side sleeping affect detection?",
+          "answer_draft": "Posture may alter the sensing environment. The actual effect requires compatible-diaper testing. Continue routine manual care rounds.",
+          "basis": "Validation pending",
+          "approved": false
+        },
+        {
+          "id": "02-07",
+          "question": "What do I do after changing a diaper?",
+          "answer_draft": "After an actual change and correct transfer, follow the app's change procedure and confirm Reset succeeds. Engineering Reset does not count as an actual change.",
+          "basis": "Engineering + Validation pending",
+          "approved": false
+        },
+        {
+          "id": "02-08",
+          "question": "Can I record a change before wetness is detected?",
+          "answer_draft": "Engineering mode does not count actual changes. In non-clinical research mode, a confirmed change may be recorded manually after the device reaches zero. This still requires real diaper validation.",
+          "basis": "Validation pending + v0.1.3 engineering design",
+          "approved": false
+        },
+        {
+          "id": "02-09",
+          "question": "What if I forgot to Reset?",
+          "answer_draft": "First confirm whether a change actually occurred and check Kit installation. Follow the app procedure; do not repeatedly reset just to clear an alert.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "02-10",
+          "question": "Can it detect stool or urine leakage?",
+          "answer_draft": "The product reports wetness events. Reliable identification of stool, leakage location or leakage volume has not been established; check manually.",
+          "basis": "Validation pending",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "03｜Bluetooth & platforms",
+      "items": [
+        {
+          "id": "03-01",
+          "question": "How do I connect a Kit?",
+          "answer_draft": "Create and select an anonymous recipient, enter the Kit label serial, wake the Kit and select Search Kit. Choose FUBURG SENSOR in the browser. The app verifies the ID before binding and accepts only the original Kit for an existing binding. Multi-Kit physical testing is pending.",
+          "basis": "Web engineering design / guide (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "03-02",
+          "question": "What if I cannot find the Kit?",
+          "answer_draft": "Check that the Kit is awake, charged, Bluetooth is on, it is nearby and no other receiver is connected. The Kit advertises intermittently; allow one full search cycle.",
+          "basis": "Guide + Specification + Engineering",
+          "approved": false
+        },
+        {
+          "id": "03-03",
+          "question": "Why does the Kit appear only sometimes?",
+          "answer_draft": "When disconnected, the specification describes about 30 seconds of advertising followed by 30 seconds of pause. Distance or interference may also affect discovery.",
+          "basis": "Specification",
+          "approved": false
+        },
+        {
+          "id": "03-04",
+          "question": "Why is the Kit missing from Windows paired devices?",
+          "answer_draft": "BLE browser connections need not appear in the Windows paired list. Confirm using fresh valid readings in the app.",
+          "basis": "Web engineering design / guide (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "03-05",
+          "question": "How far away can the Kit be?",
+          "answer_draft": "The specification states up to 15 m without obstacles. Walls, bodies and the receiver affect actual range. For initial connection, stay within 1 m.",
+          "basis": "Web engineering design / guide (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "03-06",
+          "question": "Can I connect two Kits at once?",
+          "answer_draft": "Capacity depends on receiver and software. Multi-Kit monitoring has been developed and simulated with two devices; physical capacity and acceptance testing remain pending.",
+          "basis": "v0.1.6 engineering design (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "03-07",
+          "question": "How do I know which Kit is connected?",
+          "answer_draft": "Compare the displayed serial candidate with the housing label. Uniqueness across multiple physical units still requires validation.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "03-08",
+          "question": "Can iPhone, Android or tablets connect directly?",
+          "answer_draft": "Compatible Android Chrome or desktop Chrome/Edge can attempt Web Bluetooth connection. Ordinary iPhone/iPad browsers cannot. Physical compatibility testing remains pending.",
+          "basis": "Web engineering design / guide (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "03-09",
+          "question": "Can I view from another computer remotely?",
+          "answer_draft": "This version does not provide remote viewing or cross-device synchronization. Each compatible receiver connects to its own Kit and keeps its own data.",
+          "basis": "v0.1.6 engineering design (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "03-10",
+          "question": "Can I use it without internet?",
+          "answer_draft": "The Windows local package serves the web files locally. A hosted HTTPS version requires internet to load. BLE and local processing do not require internet once loaded; full offline operation still needs validation.",
+          "basis": "v0.1.6 engineering design (physical validation pending)",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "04｜Disconnection & recovery",
+      "items": [
+        {
+          "id": "04-01",
+          "question": "Why did the connection drop?",
+          "answer_draft": "Possible causes include distance, obstructions, interference, Kit sleep or low power, and receiver Bluetooth or power changes. Check status and last reception time.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "04-02",
+          "question": "Will I be alerted when disconnected?",
+          "answer_draft": "The web app is designed to show an interruption warning and speak when local voice is enabled and the page runs normally. Physical Web Bluetooth validation is pending.",
+          "basis": "Web engineering design / guide (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "04-03",
+          "question": "Will it reconnect automatically?",
+          "answer_draft": "While the page runs in the foreground, it attempts to reconnect to the selected original Kit and verifies the full ID. Reconnection is not guaranteed when backgrounded, locked, closed or permissions are revoked. Physical testing is pending.",
+          "basis": "Web engineering design / guide (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "04-04",
+          "question": "Will manual disconnection reconnect automatically?",
+          "answer_draft": "No. Intentional disconnection differs from an unexpected drop. Reconnect manually when monitoring is needed.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "04-05",
+          "question": "Will I hear when reconnection succeeds?",
+          "answer_draft": "Recovery voice was tested in the Windows engineering version. Voice must be enabled and available; the web implementation still requires physical verification.",
+          "basis": "v0.1.6 engineering design (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "04-06",
+          "question": "What if reconnection repeatedly fails?",
+          "answer_draft": "Check the recipient manually, then verify power, distance, Bluetooth and whether another receiver occupies the Kit. Contact support if it cannot recover.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "04-07",
+          "question": "Can I detect wetness while disconnected?",
+          "answer_draft": "The app cannot receive real-time data during disconnection. Cumulative changes may appear after reconnection, but individual events and times cannot be guaranteed.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "04-08",
+          "question": "Why is it connected but readings stop updating?",
+          "answer_draft": "Notifications may have stopped or page data may be stale. Check last reception time; treat readings beyond the freshness limit as interrupted and verify manually.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "04-09",
+          "question": "What if the count is zero after reconnection?",
+          "answer_draft": "Zero does not prove a change. Check whether power-off or reset occurred and whether the diaper was changed, then use the external-zero confirmation procedure.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "04-10",
+          "question": "Does monitoring continue after closing the page?",
+          "answer_draft": "No. Closing the web page stops monitoring and voice. Locking or background suspension may interrupt them. Keep the page visible and screen on. For Windows background reception use the separate v0.1.3 engineering version.",
+          "basis": "Web engineering design / guide (physical validation pending)",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "05｜Charging & battery",
+      "items": [
+        {
+          "id": "05-01",
+          "question": "How do I charge it?",
+          "answer_draft": "Use the dedicated magnetic cable and DC 5 V/0.5 A power supply specified in the guide.",
+          "basis": "Guide + Specification",
+          "approved": false
+        },
+        {
+          "id": "05-02",
+          "question": "Must I fully charge it before first use?",
+          "answer_draft": "Yes. The guide requires a full charge before first use.",
+          "basis": "Guide",
+          "approved": false
+        },
+        {
+          "id": "05-03",
+          "question": "How long does a full charge last?",
+          "answer_draft": "The specification states at least 72 hours under normal use. Actual runtime depends on use and environment.",
+          "basis": "Specification",
+          "approved": false
+        },
+        {
+          "id": "05-04",
+          "question": "How much battery is left now?",
+          "answer_draft": "Check the battery and last reception time on the home page. When disconnected or stale, old battery values are not current readings.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "05-05",
+          "question": "How do I know charging is complete?",
+          "answer_draft": "The guide states the green light remains on while charging and turns off when full. Also check cable contact.",
+          "basis": "Guide",
+          "approved": false
+        },
+        {
+          "id": "05-06",
+          "question": "Is there a low battery warning?",
+          "answer_draft": "The specification states a red flash every 10 seconds below 3.5 V. App low battery alerts are implemented; physical low-battery testing is pending.",
+          "basis": "Specification + Validation pending",
+          "approved": false
+        },
+        {
+          "id": "05-07",
+          "question": "Can I use a phone fast charger?",
+          "answer_draft": "Use only approved power specifications and the dedicated magnetic cable. Do not use an unverified fast charger.",
+          "basis": "Specification",
+          "approved": false
+        },
+        {
+          "id": "05-08",
+          "question": "Can I charge while wearing it?",
+          "answer_draft": "No approved charging-while-worn procedure is available. Remove the device before charging according to the guide and arrange manual care.",
+          "basis": "Confirmation pending",
+          "approved": false
+        },
+        {
+          "id": "05-09",
+          "question": "What if charging does not respond?",
+          "answer_draft": "Check the power supply, dedicated cable contact, dryness and cleanliness of contacts. If still abnormal, stop use and contact support.",
+          "basis": "Guide + Confirmation pending",
+          "approved": false
+        },
+        {
+          "id": "05-10",
+          "question": "Can I replace the battery myself?",
+          "answer_draft": "Do not disassemble the built-in lithium battery or pry open the housing. Contact the manufacturer.",
+          "basis": "Specification",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "06｜Buttons & indicators",
+      "items": [
+        {
+          "id": "06-01",
+          "question": "How do I turn it on?",
+          "answer_draft": "The specification says briefly press once to wake it; the green light flashes.",
+          "basis": "Specification",
+          "approved": false
+        },
+        {
+          "id": "06-02",
+          "question": "How do I turn it off or put it to sleep?",
+          "answer_draft": "Hold for about 6 seconds for deep sleep. The red light illuminates for about one second then turns off. Sleep interrupts monitoring.",
+          "basis": "Specification",
+          "approved": false
+        },
+        {
+          "id": "06-03",
+          "question": "What does a flashing green light mean?",
+          "answer_draft": "Usually Bluetooth discovery or connection seeking. Interpret with the current operation and app status.",
+          "basis": "Guide + Specification",
+          "approved": false
+        },
+        {
+          "id": "06-04",
+          "question": "What does a steady green light mean?",
+          "answer_draft": "It may indicate charging or a brief light after connection succeeds. Distinguish by the operating context.",
+          "basis": "Specification",
+          "approved": false
+        },
+        {
+          "id": "06-05",
+          "question": "What does a steady or flashing red light mean?",
+          "answer_draft": "It may indicate wetness or low battery. Compare the app count, battery and flashing pattern.",
+          "basis": "Guide + Engineering",
+          "approved": false
+        },
+        {
+          "id": "06-06",
+          "question": "Does the red light turning off mean no change is needed?",
+          "answer_draft": "No. It may turn off automatically and does not prove wetness is resolved or the diaper changed.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "06-07",
+          "question": "Is the Kit broken if no light is on?",
+          "answer_draft": "Not necessarily. Lights may turn off after connecting or during sleep. Check fresh app readings and device status.",
+          "basis": "Specification",
+          "approved": false
+        },
+        {
+          "id": "06-08",
+          "question": "What happens if I double-press?",
+          "answer_draft": "Documents say it triggers a wetness event, but bench feedback suggests it may zero the count. The discrepancy is unresolved; do not instruct users to double-press.",
+          "basis": "Confirmation pending",
+          "approved": false
+        },
+        {
+          "id": "06-09",
+          "question": "What happens if I hold the button over 10 seconds?",
+          "answer_draft": "The specification describes hardware reset. It may affect monitoring and is not the routine change procedure. Do not operate unless instructed by manufacturer support.",
+          "basis": "Specification",
+          "approved": false
+        },
+        {
+          "id": "06-10",
+          "question": "Is app Reset the same as restarting hardware?",
+          "answer_draft": "No. Engineering app Reset was tested to clear count and Alarm; it is not a power restart.",
+          "basis": "Engineering",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "07｜Wetness & drop alerts",
+      "items": [
+        {
+          "id": "07-01",
+          "question": "What does one wetness event mean?",
+          "answer_draft": "One valid event reported by the Kit; it does not necessarily equal one physiological urination or a fixed urine volume.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "07-02",
+          "question": "Can I choose the change threshold?",
+          "answer_draft": "Select 1–3 events in device settings. This does not change the hardware threshold. Physical web testing is pending.",
+          "basis": "Web engineering design / guide (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "07-03",
+          "question": "What do the drop colors mean?",
+          "answer_draft": "Gray means the corresponding count is not reached; blue means an event was detected; red indicates the app change threshold is reached. Disconnection does not mean dry.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "07-04",
+          "question": "Why does the count exceed three?",
+          "answer_draft": "The Kit was observed to continue counting beyond the threshold. The app retains the actual count and pending alert.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "07-05",
+          "question": "How quickly is wetness detected?",
+          "answer_draft": "Response time on actual diapers has not been validated. No fixed number of seconds is guaranteed.",
+          "basis": "Validation pending",
+          "approved": false
+        },
+        {
+          "id": "07-06",
+          "question": "Can closely spaced events be missed?",
+          "answer_draft": "Testing mentioned an approximately 120-second blocking period. Exact firmware conditions remain unconfirmed. Event count is not equivalent to physiological urination count.",
+          "basis": "Validation pending",
+          "approved": false
+        },
+        {
+          "id": "07-07",
+          "question": "Why is there no alert despite wetness?",
+          "answer_draft": "Check the person immediately. Verify connection, battery, compatible diaper installation and voice settings. Stop relying on monitoring and contact support if abnormal.",
+          "basis": "Engineering + Validation pending",
+          "approved": false
+        },
+        {
+          "id": "07-08",
+          "question": "Why is there an alert when dry?",
+          "answer_draft": "External temperature or sensing conditions may cause extra events; suspected false triggers occurred during bench tests. Check manually; do not dismiss alerts without checking.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "07-09",
+          "question": "Can I measure urine in milliliters?",
+          "answer_draft": "No validated urine-volume conversion is available. Counts cannot be converted to milliliters.",
+          "basis": "Validation pending",
+          "approved": false
+        },
+        {
+          "id": "07-10",
+          "question": "Does a count of zero mean dry?",
+          "answer_draft": "No. Zero means no valid event recorded, not necessarily a dry diaper. Manual care checks are still needed.",
+          "basis": "Engineering",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "08｜Voice alerts & Reset",
+      "items": [
+        {
+          "id": "08-01",
+          "question": "How do I enable voice alerts?",
+          "answer_draft": "Enable voice on the home page and test the selected local language. Preferences are saved, but reopening may require a click to authorize audio. The web version has no Windows background voice.",
+          "basis": "v0.1.6 engineering design (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "08-02",
+          "question": "Can I turn voice off?",
+          "answer_draft": "Yes, in the app settings. Continue checking the screen actively; silent monitoring must not be the only alert method.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "08-03",
+          "question": "What is said at the first or second wetness event?",
+          "answer_draft": "Before the threshold, voice announces the count as configured; at the threshold it requests a change. Each stage still requires full physical acceptance.",
+          "basis": "Engineering + Validation pending",
+          "approved": false
+        },
+        {
+          "id": "08-04",
+          "question": "What is said at the change threshold?",
+          "answer_draft": "When voice is enabled it requests a diaper change. Repeated overdue alerts were confirmed in engineering testing.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "08-05",
+          "question": "Will alerts repeat if I do not change the diaper?",
+          "answer_draft": "The web version retains repeated alerts with increasing playback volume until confirmation. The page must remain in the foreground and local voice must be available; physical validation is pending.",
+          "basis": "Web engineering design / guide (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "08-06",
+          "question": "Can I adjust reminder timing and volume?",
+          "answer_draft": "Adjust the repeat interval and playback volume in voice settings. This does not change the device's system volume.",
+          "basis": "Web engineering design / guide (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "08-07",
+          "question": "Why is there a red warning but no sound?",
+          "answer_draft": "Enable and test voice in settings. Check volume, mute, output device and local voice for the selected language. If sound fails, check the person manually. Thai can use a verified offline audio pack. A tone is not spoken Thai.",
+          "basis": "v0.1.6 engineering design (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "08-08",
+          "question": "Does voice stop after Reset?",
+          "answer_draft": "Engineering Reset was tested to stop repeated voice after success. Confirm that count and Alarm reach zero.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "08-09",
+          "question": "Why is there a change alert with a zero count?",
+          "answer_draft": "An old pending alert may remain after external zeroing. Confirm whether a change actually occurred. If not, do not confirm; reminders continue. Engineering confirmation does not count a change. Non-clinical research mode can separately record one actual change.",
+          "basis": "Engineering + v0.1.3 engineering design",
+          "approved": false
+        },
+        {
+          "id": "08-10",
+          "question": "Will voice work with a closed page or locked phone?",
+          "answer_draft": "Not guaranteed. Closing the page stops monitoring and voice; lock or background suspension may interrupt them. Screen wake lock only applies to supported foreground pages.",
+          "basis": "Web engineering design / guide (physical validation pending)",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "09｜Care records & trends",
+      "items": [
+        {
+          "id": "09-01",
+          "question": "Where can I see today's wetness count?",
+          "answer_draft": "See daily care statistics on the home page. Keep engineering and actual care data separate.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "09-02",
+          "question": "Where can I see today's diaper usage?",
+          "answer_draft": "See the change count on the home page. Actual data must come from confirmed changes, not every Reset.",
+          "basis": "Engineering + Validation pending",
+          "approved": false
+        },
+        {
+          "id": "09-03",
+          "question": "How do I see the last change time?",
+          "answer_draft": "Check the last change on the home page. Engineering Reset or an absent valid record is not an actual care time.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "09-04",
+          "question": "What is average response time?",
+          "answer_draft": "Time from reaching the change threshold to confirmed handling. Incomplete events or missing records must be distinguished.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "09-05",
+          "question": "How do I view a week, month or three months?",
+          "answer_draft": "Switch between 7, 30 and 90 days in the trends section. The interface was tested; actual care statistics still require validation.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "09-06",
+          "question": "Why are daily values always zero?",
+          "answer_draft": "Engineering data is excluded from actual care statistics. If actual mode has missing values, check monitoring coverage and change records.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "09-07",
+          "question": "Is data erased at midnight?",
+          "answer_draft": "Daily statistics use local care dates; history should remain. Day rollover and time-zone scenarios still require acceptance testing.",
+          "basis": "Validation pending",
+          "approved": false
+        },
+        {
+          "id": "09-08",
+          "question": "Can I correct a wrong change record?",
+          "answer_draft": "Correction and auditing features are pending. Do not edit the database directly, as this may damage records.",
+          "basis": "Development pending",
+          "approved": false
+        },
+        {
+          "id": "09-09",
+          "question": "Will records disappear when replacing a Kit?",
+          "answer_draft": "History is linked to the anonymous care ID. Confirm the old Kit is zero and has no pending alert, disconnect and unbind, then bind the new Kit. History remains, but the comparable seven-day baseline restarts after replacement. A faulty Kit that cannot zero requires separate handling; do not force transfer.",
+          "basis": "Web engineering design / guide (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "09-10",
+          "question": "Can I export Excel or print a report?",
+          "answer_draft": "Local JSON backup export is available. Excel and formal care reports are not yet provided.",
+          "basis": "Web engineering design / guide (physical validation pending)",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "10｜Seven-day learning & anomalies",
+      "items": [
+        {
+          "id": "10-01",
+          "question": "Why does learning require seven days?",
+          "answer_draft": "At least seven valid monitoring days establish an initial individual baseline, not merely seven calendar days.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "10-02",
+          "question": "Will wetness alerts work during learning?",
+          "answer_draft": "Immediate wetness and basic device alerts do not require seven days. Only personalized anomaly analysis requires a valid baseline.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "10-03",
+          "question": "Will unusually frequent wetness trigger an alert?",
+          "answer_draft": "Same-time individual comparison is implemented and simulated. Real-data judgment requires validation; an anomaly is not a disease diagnosis.",
+          "basis": "Engineering + Validation pending",
+          "approved": false
+        },
+        {
+          "id": "10-04",
+          "question": "Will unusually infrequent wetness trigger an alert?",
+          "answer_draft": "Preliminary analysis can identify low counts, but first rule out disconnection and insufficient data. It cannot diagnose low urine output or disease.",
+          "basis": "Engineering + Validation pending",
+          "approved": false
+        },
+        {
+          "id": "10-05",
+          "question": "Will unusually high or low diaper usage trigger an alert?",
+          "answer_draft": "Usage anomaly analysis has been developed and simulated. Actual change statistics and valid baselines still require validation.",
+          "basis": "Engineering + Validation pending",
+          "approved": false
+        },
+        {
+          "id": "10-06",
+          "question": "What are Ta and To?",
+          "answer_draft": "Ta is ambient temperature and To is target temperature. Neither is calibrated as clinical human body temperature.",
+          "basis": "Specification + Engineering",
+          "approved": false
+        },
+        {
+          "id": "10-07",
+          "question": "What is a relative temperature anomaly?",
+          "answer_draft": "A change relative to the environment or personal historical baseline may involve installation, environment or care conditions. It does not mean disease.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "10-08",
+          "question": "Does higher temperature mean fever?",
+          "answer_draft": "The Kit cannot determine fever. Check with a suitable thermometer and seek medical assistance if necessary.",
+          "basis": "Specification + Engineering",
+          "approved": false
+        },
+        {
+          "id": "10-09",
+          "question": "Does a sudden temperature drop mean hypothermia?",
+          "answer_draft": "It cannot determine that directly. Check the person, Kit installation and environment manually. Measure appropriately and seek help if needed.",
+          "basis": "Engineering",
+          "approved": false
+        },
+        {
+          "id": "10-10",
+          "question": "Do disconnected periods or engineering tests count toward seven days?",
+          "answer_draft": "Disconnections must not be treated as normal zero events. Engineering and simulated data are excluded from the actual baseline. Valid-day criteria still require formal acceptance.",
+          "basis": "Engineering",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "11｜Cleaning & safety",
+      "items": [
+        {
+          "id": "11-01",
+          "question": "Is the Kit waterproof?",
+          "answer_draft": "IPX4 splash resistance only. Do not immerse or clean with high-pressure water.",
+          "basis": "Specification",
+          "approved": false
+        },
+        {
+          "id": "11-02",
+          "question": "Can I rinse it with water?",
+          "answer_draft": "The quick guide mentions brief rinsing, while the specification calls for a damp cloth and prohibits high-pressure water. Use the more conservative damp-cloth method; do not immerse.",
+          "basis": "Guide + Specification",
+          "approved": false
+        },
+        {
+          "id": "11-03",
+          "question": "Can I use alcohol, bleach or disinfectant?",
+          "answer_draft": "Material compatibility with these chemicals is not confirmed. Do not use until FUBURG approves the cleaning method.",
+          "basis": "Confirmation pending",
+          "approved": false
+        },
+        {
+          "id": "11-04",
+          "question": "How do I clean the sensing window?",
+          "answer_draft": "Clean gently using approved methods. Current documents do not specify a dedicated window method. Do not use sharp tools or unapproved cleaners.",
+          "basis": "Confirmation pending",
+          "approved": false
+        },
+        {
+          "id": "11-05",
+          "question": "What if the Kit falls into water?",
+          "answer_draft": "Stop use and charging; do not disassemble. Contact the manufacturer to determine safe reuse and arrange manual care.",
+          "basis": "Specification + Safety",
+          "approved": false
+        },
+        {
+          "id": "11-06",
+          "question": "Can I use a dropped or cracked Kit?",
+          "answer_draft": "Stop relying on a potentially damaged device. Discontinue use and contact the manufacturer for inspection.",
+          "basis": "Guide + Safety",
+          "approved": false
+        },
+        {
+          "id": "11-07",
+          "question": "What operating temperatures are allowed?",
+          "answer_draft": "The specified operating range is −10 to 50°C. Outside it the device may be damaged. This is not a recommended ambient range for the person.",
+          "basis": "Specification",
+          "approved": false
+        },
+        {
+          "id": "11-08",
+          "question": "Can it be used near a pacemaker or defibrillator?",
+          "answer_draft": "Current guides prohibit use near such medical electronics. Do not use without formal manufacturer safety confirmation.",
+          "basis": "Guide + Specification",
+          "approved": false
+        },
+        {
+          "id": "11-09",
+          "question": "Can hospitals or long-term care facilities use it?",
+          "answer_draft": "Current documents prohibit operation in medical facilities or medical care institutions. FUBURG and the manufacturer must clarify institutional suitability; it must not be claimed suitable yet.",
+          "basis": "Guide + Specification + Confirmation pending",
+          "approved": false
+        },
+        {
+          "id": "11-10",
+          "question": "What about children, pets and battery abnormalities?",
+          "answer_draft": "Keep the device and accessories away from children and pets. Do not disassemble, crush, heat or puncture the battery. If swelling, unusual heat or leakage occurs, stop use and charging and contact the manufacturer.",
+          "basis": "Guide + Specification + Safety",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "category": "12｜Data, warranty & support",
+      "items": [
+        {
+          "id": "12-01",
+          "question": "Where is data stored?",
+          "answer_draft": "In IndexedDB in the current browser, not Firebase. Different devices, browsers and website origins are isolated; clearing site data may erase records.",
+          "basis": "Web engineering design / guide (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "12-02",
+          "question": "Is data sent to external AI services?",
+          "answer_draft": "The app uses a fixed local FAQ, with no external AI API. Voice search requires local recognition for the chosen language and never switches to cloud recognition; reading uses a local voice.",
+          "basis": "v0.1.6 engineering design (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "12-03",
+          "question": "Can I recover data after changing computers or reinstalling?",
+          "answer_draft": "Export a v0.1.5-compatible JSON backup and import into an empty, disconnected browser database. Existing data is not overwritten. Earlier v0.1.4 and Windows SQLite records remain separate and are not assigned automatically.",
+          "basis": "Web engineering design / guide (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "12-04",
+          "question": "Does Google Drive back up automatically?",
+          "answer_draft": "Not developed or accepted yet. Do not assume cloud backup exists.",
+          "basis": "Development pending",
+          "approved": false
+        },
+        {
+          "id": "12-05",
+          "question": "Is there a monthly app fee?",
+          "answer_draft": "The engineering version targets zero additional service fees. Commercial price and service policies are not yet confirmed.",
+          "basis": "Web engineering design / guide (physical validation pending)",
+          "approved": false
+        },
+        {
+          "id": "12-06",
+          "question": "How long is the warranty?",
+          "answer_draft": "The quick guide states a 12-month main-unit warranty from shipment.",
+          "basis": "Guide",
+          "approved": false
+        },
+        {
+          "id": "12-07",
+          "question": "What is excluded from free warranty?",
+          "answer_draft": "The guide lists misuse, damage caused by unauthorized disassembly or non-original accessories, natural disasters, expired warranty or missing proof.",
+          "basis": "Guide",
+          "approved": false
+        },
+        {
+          "id": "12-08",
+          "question": "What if the charging cable is lost or Kit breaks?",
+          "answer_draft": "Contact FUBURG for original accessories or repair information. Do not use unverified cables or disassemble it yourself.",
+          "basis": "Guide + Specification",
+          "approved": false
+        },
+        {
+          "id": "12-09",
+          "question": "Where can I buy it or ask for pricing?",
+          "answer_draft": "Official pricing, channels and subsidy eligibility are not confirmed in this FAQ. Refer to official FUBURG announcements or support.",
+          "basis": "Confirmation pending",
+          "approved": false
+        },
+        {
+          "id": "12-10",
+          "question": "How do I contact FUBURG support?",
+          "answer_draft": "The quick guide lists 0800-211-135 and www.fuburg.com. Verify contact details before commercial launch.",
+          "basis": "Guide",
+          "approved": false
+        }
+      ]
+    }
+  ]
+}
