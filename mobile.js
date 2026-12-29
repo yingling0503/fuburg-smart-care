@@ -1,6 +1,6 @@
 'use strict';
 (()=>{
- let installEvent=null,offlineReady=false,swFailed=false;
+ let installEvent=null,offlineReady=false,swFailed=false,registration=null,requestedUpdate=false;
  const $m=id=>document.getElementById(id);
  const tr=(zh,en,th)=>L10N.choose(zh,en,th);
  function render(){
@@ -15,9 +15,17 @@
  window.addEventListener('appinstalled',()=>{installEvent=null;render()});
  document.addEventListener('DOMContentLoaded',async()=>{
   $m('pwaInstall').onclick=async()=>{if(!installEvent)return;const ev=installEvent;installEvent=null;try{await ev.prompt();await ev.userChoice;}finally{render()}};
+  $m('pwaUpdate').onclick=async()=>{const msg=$m('pwaUpdateStatus');try{
+    if(!registration)throw Error('此瀏覽器未啟用離線更新，請連網後重新開啟網頁。');
+    if(registration.waiting){const response=await W.api('/api/state');const state=await response.json();
+      if(!state.locked||!state.storage_ok||state.scan_busy||state.people.some(p=>p.desired||p.busy))throw Error('請先中斷所有 Kit 並關閉其他照護中心視窗，再更新。');
+      requestedUpdate=true;registration.waiting.postMessage({type:'FUBURG_ACTIVATE_UPDATE'});msg.textContent='正在切換新版；照護資料不會清除。';return;}
+    await registration.update();msg.textContent=registration.waiting?'新版已下載，請再按一次檢查更新。':registration.installing?'正在下載更新，完成後再按一次。':'目前沒有待安裝的更新。';
+  }catch(e){msg.textContent=e.message;}};
+  if('serviceWorker' in navigator)navigator.serviceWorker.addEventListener('controllerchange',()=>{if(requestedUpdate)location.reload();});
   $m('mobileSupport').onclick=()=>$m('supportOpen').click();
   document.addEventListener('fuburg-language',render);render();
-  if('serviceWorker' in navigator&&isSecureContext){try{await navigator.serviceWorker.register('./sw.js',{scope:'./'});await navigator.serviceWorker.ready;offlineReady=true;}catch{swFailed=true;}}else swFailed=true;
+  if('serviceWorker' in navigator&&isSecureContext){try{registration=await navigator.serviceWorker.register('./sw.js',{scope:'./',updateViaCache:'none'});await navigator.serviceWorker.ready;offlineReady=true;}catch{swFailed=true;}}else swFailed=true;
   render();
  });
 })();

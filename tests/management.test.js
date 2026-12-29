@@ -1,0 +1,13 @@
+'use strict';
+const assert=require('node:assert/strict'),P=require('../people.js'),C=require('../core.js');
+let d=P.init();let a=P.create(d,'P001','A01'),b=P.create(d,'P002','A02');
+const time=Date.now();C.add(a.engineering.rows,time,{wet:2});P.bind(d,'P001','A52611180014','2611180014');
+assert.throws(()=>P.archive(d,'P001'));assert.throws(()=>P.removeTest(d,'P001'));assert.throws(()=>P.rename(d,'P001','P003'));
+a.device.previous=0;P.unbind(d,'P001');assert.equal(a.kit,null);assert.equal(a.bindings.length,1);assert.equal(C.analyze(a.engineering.rows,time,'engineering').today.wet,2);
+P.archive(d,'P001');const c=P.create(d,'P003','A01');assert.throws(()=>P.restore(d,'P001','A01'));P.restore(d,'P001','A03');assert.equal(a.archived,false);assert.equal(a.bed,'A03');assert.equal(a.bindings.length,1);
+P.rename(d,'P001','P004');assert.equal(d.people.P004,a);assert.equal(d.people.P001,undefined);assert.equal(a.id,'P004');assert.throws(()=>P.rename(d,'P004','P002'));P.archive(d,'P004');P.removeTest(d,'P004');assert.equal(d.people.P004,undefined);assert.equal(d.people.P002,b);assert.equal(d.people.P003,c);
+C.add(b.research.rows,time,{changes:1});assert.throws(()=>P.removeTest(d,'P002'));P.archive(d,'P002');assert.throws(()=>P.removeTest(d,'P002'));P.restore(d,'P002','A02');assert.equal(C.analyze(b.research.rows,time,'research').today.changes,1);
+P.remember(d,'A52611180014','browser-opaque-1');P.remember(d,'A52611180015','browser-opaque-2');P.remember(d,'A52611180015','browser-opaque-1');assert.equal(d.kits.A52611180014.browser_id,null);assert.equal(d.kits.A52611180015.browser_id,'browser-opaque-1');P.bind(d,'P003','A52611180015','2611180015');assert.throws(()=>P.forget(d,'A52611180015'));P.forget(d,'A52611180014');assert(!d.kits.A52611180014);
+const old=P.init();delete old.kits;const p=P.create(old,'OLD','B01');P.bind(old,'OLD','A52611180014','2611180014');P.prepare(old);assert.equal(old.kits.A52611180014.browser_id,null);assert.equal(p.kit,'A52611180014');p.device.previous=0;P.unbind(old,'OLD');P.forget(old,'A52611180014');P.prepare(old);assert(!old.kits.A52611180014);assert.equal(p.bindings.length,1);
+assert.throws(()=>P.remember(old,'2611180014','x'));assert.throws(()=>P.create(old,'__PROTO__'));assert.throws(()=>P.bind(old,'OLD','A52611180015','2611180014'));
+console.log('PASS: person lifecycle, research retention, old schema migration, Kit mapping, identity guard');
